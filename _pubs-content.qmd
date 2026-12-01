@@ -192,7 +192,7 @@
 [2026]{.year}
 
 ::: {.body}
-[Hepatic steatosis and hepatocellular carcinoma risk in chronic hepatitis B: a Mendelian randomization study in TPMI]{.ptitle} [Poster]{.tag .grey}
+[Genetically predicted hepatic steatosis increases hepatocellular carcinoma risk in patients with chronic hepatitis B: a Mendelian randomization study stratified by diabetes mellitus]{.ptitle} [Poster]{.tag .grey}
 
 [**Su J-Y** et al.]{.authors}
 
@@ -204,7 +204,7 @@
 [2026]{.year}
 
 ::: {.body}
-[Investigating the pleiotropic effects of splice-affecting variants on cancer and metabolic diseases]{.ptitle} [Poster]{.tag .grey} [Award]{.tag .coral}
+[Investigating the pleiotropic effects of splice-affecting variants on cancer and metabolic diseases]{.ptitle} [Poster and flash talk]{.tag .grey} [Award]{.tag .coral}
 
 [**Su J-Y**, Lai E-Y, Lin C-L, Huang Y-T]{.authors}
 
