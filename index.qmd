@@ -1,29 +1,25 @@
 ---
 pagetitle: "Jia-Ying Su 蘇家瑩"
 page-layout: article
-title-block-banner: false
-body-classes: home
 ---
 
-::: {.hero .column-screen}
-::: {.hero-inner}
+::: {.hero}
 <!-- Photo comes straight from the GitHub profile picture -->
-<img class="avatar" src="https://github.com/dasiav7.png?size=460" alt="Portrait of Jia-Ying Su">
+<img class="avatar" src="https://github.com/dasiav7.png?size=400" alt="Jia-Ying Su">
 
 ::: {.hero-text}
-[Jia-Ying Su]{.hero-name}
+[Statistical genetics · RNA biology]{.eyebrow}
 
-[蘇家瑩]{.zh}
+<h1>Jia-Ying Su <span class="zh">蘇家瑩</span></h1>
 
 [Postdoctoral researcher at Academia Sinica. I study how genetic variants that act on RNA shape human disease, from high-throughput assays to biobank-scale statistics.]{.lead}
 
 ::: {.btn-row}
-[Read my publications](publications.qmd){.solid}
+[Publications](publications.qmd){.solid}
 [Google Scholar](https://scholar.google.com/citations?user=TPh17sEAAAAJ)
+[Email](mailto:jysu@as.edu.tw)
 [GitHub](https://github.com/dasiav7)
 [ORCID](https://orcid.org/0000-0001-5934-5458)
-[Email](mailto:jysu@as.edu.tw)
-:::
 :::
 :::
 :::
@@ -38,21 +34,29 @@ My work connects massively parallel functional assays with statistical genetics 
 
 ::: {.cards}
 ::: {.card-x}
+[🧬]{.emoji}
+
 ### Splicing variants
 Splice-affecting variants and their pleiotropic effects on cancer and metabolic diseases.
 :::
 
 ::: {.card-x}
+[🧪]{.emoji}
+
 ### UTR variants
 How mutations in untranslated regions change RNA stability and translation.
 :::
 
 ::: {.card-x}
+[📈]{.emoji}
+
 ### Causal inference
 Survival and mediation analysis, and Mendelian randomization in biobank cohorts.
 :::
 
 ::: {.card-x}
+[🔬]{.emoji}
+
 ### Proteomics
 Quantitative mass spectrometry analysis of cellular differentiation.
 :::
