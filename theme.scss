@@ -186,3 +186,62 @@ main h2 {
 .moments figure { margin: 0; }
 .moments img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 18px; box-shadow: 0 16px 36px -20px rgba(20, 33, 61, .55); }
 .moments figcaption { font-size: .9rem; color: #5c677d; margin-top: .6rem; line-height: 1.45; }
+
+/* CV page: download button and last-updated line */
+.cv-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.4rem; margin: 0 0 1.5rem; }
+.cv-bar p { margin: 0; }
+.cv-download {
+  display: inline-block; padding: .7rem 1.5rem; border-radius: 999px; font-weight: 600; color: #fff; background: #e76f51;
+  box-shadow: 0 10px 24px -12px rgba(231, 111, 81, .9); transition: background .15s ease;
+  &:hover { background: #14213d; color: #fff; }
+}
+.cv-updated { font-size: .92rem; color: #5c677d; }
+
+/* Print layout for cv-pdf.html, the page that becomes the PDF */
+@page { size: A4; margin: 15mm 16mm 16mm; }
+.cv-pdf {
+  background: #fff; font-size: 9.6pt; line-height: 1.45; color: #1f2937;
+  #quarto-header, .nav-footer, #title-block-header, #quarto-search-results { display: none; }
+  #quarto-content, main.content { padding: 0 !important; margin: 0 !important; max-width: none; }
+  .page-columns { display: block; }
+  a { color: inherit; text-decoration: none; }
+  p { margin: 0; }
+
+  .cvh { display: flex; justify-content: space-between; align-items: flex-end; gap: 10mm; padding-bottom: 4mm; margin-bottom: 1mm; border-bottom: 1.2mm solid transparent; border-image: linear-gradient(90deg, #0f4c5c, #2a9d8f 55%, #e76f51) 1; }
+  .cvh-name { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 27pt; line-height: 1.05; color: #14213d; }
+  .cvh-name span { font-family: "Noto Sans TC", sans-serif; font-weight: 400; font-size: 12pt; letter-spacing: .12em; color: #5c677d; margin-left: 2mm; }
+  .cvh-role { font-weight: 600; font-size: 11pt; color: #0f766e; margin-top: 2mm; }
+  .cvh-org { color: #374151; }
+  .cvh-contact { text-align: right; white-space: nowrap; font-size: 9pt; line-height: 1.55; color: #374151; }
+
+  h1.cv-part, h2 { font-family: "Fraunces", Georgia, serif; font-weight: 700; color: #14213d; border: 0; break-after: avoid; }
+  h1.cv-part { font-size: 15pt; margin: 7mm 0 0; padding-bottom: 1.2mm; border-bottom: .3mm solid #14213d; }
+  h2 { font-size: 12pt; margin: 6mm 0 2mm; padding: 0 0 1mm; border-bottom: .2mm solid #cbd5e1; }
+  h2::after { display: none; }
+
+  .timeline { border: 0; margin: 0; padding: 0; }
+  .tl-item { display: grid; grid-template-columns: 35mm 1fr; column-gap: 4mm; margin: 0 0 2.2mm; break-inside: avoid; }
+  .tl-item::before { display: none; }
+  .tl-item > p:first-child { grid-column: 1; grid-row: 1 / span 6; }
+  .tl-item > p:not(:first-child) { grid-column: 2; }
+  .tl-item .when { font-family: inherit; font-weight: 600; font-size: 9pt; color: #0f766e; }
+  .tl-item .what { font-weight: 600; font-size: 10pt; color: #14213d; }
+  .tl-item .where, .tl-item .note { font-size: 9.2pt; color: #374151; margin: 0; max-width: none; }
+
+  .cards { display: block; margin: 0; }
+  .card-x { display: grid; grid-template-columns: 35mm 1fr; column-gap: 4mm; background: none; border: 0; border-radius: 0; box-shadow: none; padding: 0; margin: 0 0 1.4mm; break-inside: avoid; }
+  .card-x h3 { font-family: inherit; font-size: 9pt; font-weight: 600; color: #0f766e; margin: 0; }
+  .card-x p { font-size: 9.2pt; color: #374151; }
+
+  .cv-footnote { display: block; font-size: 8.6pt; color: #5c677d; margin-top: 1.5mm; }
+  .pub { display: grid; grid-template-columns: 11mm 1fr; column-gap: 3mm; background: none; border: 0; border-radius: 0; box-shadow: none; padding: 0; margin: 0 0 2.4mm; break-inside: avoid; }
+  .pub .year { font-family: inherit; font-size: 9pt; font-weight: 600; color: #0f766e; min-width: 0; line-height: 1.45; }
+  .pub .ptitle { font-size: 9.6pt; font-weight: 600; color: #14213d; line-height: 1.35; }
+  .pub .authors { font-size: 8.9pt; color: #374151; margin: .4mm 0 0; }
+  .pub .venue { font-size: 8.9pt; color: #374151; }
+  .pub .venue a { color: #0f766e; }
+  .tag { font-size: 7.4pt; padding: 0 1.6mm; margin-left: 1mm; border: .2mm solid currentColor; background: none !important; }
+  ul { margin: 0; padding-left: 5mm; }
+  li { font-size: 9.2pt; margin-bottom: .8mm; max-width: none; }
+  .cv-stamp { display: block; margin-top: 7mm; padding-top: 2mm; border-top: .2mm solid #cbd5e1; font-size: 8pt; color: #6b7280; text-align: right; }
+}

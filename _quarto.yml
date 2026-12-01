@@ -10,6 +10,7 @@ project:
     - icon.png
     - logo.svg
     - og-card.png
+    - Jia-Ying-Su-CV.pdf
 
 website:
   title: "Jia-Ying Su"
@@ -46,3 +47,6 @@ format:
         <meta name="theme-color" content="#14213d">
         <meta name="apple-mobile-web-app-capable" content="yes">
         <meta name="apple-mobile-web-app-title" content="Jia-Ying Su">
+
+filters:
+  - updated.lua

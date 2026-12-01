@@ -1,0 +1,194 @@
+## Journal articles
+
+::: {.pub}
+[2025]{.year}
+
+::: {.body}
+[Multiplexed assays of human disease-relevant mutations reveal UTR dinucleotide composition as a major determinant of RNA stability]{.ptitle} [Co-first author]{.tag .coral}
+
+[**Su J-Y**\*, Wang Y-L\*, Hsieh Y-T, Chang Y-C, Yang C-H, Kang Y, Huang Y-T, Lin C-L]{.authors}
+
+[*eLife* 13:RP97682 · [doi:10.7554/eLife.97682](https://doi.org/10.7554/eLife.97682)]{.venue}
+:::
+:::
+
+::: {.pub}
+[2025]{.year}
+
+::: {.body}
+[Massively parallel splicing assay to examine splicing errors caused by disease-related intronic variants]{.ptitle}
+
+[Chiang H-L\*, Huang A-C\*, Pan S-W, **Su J-Y**, Huang Y-T, Lin C-L]{.authors}
+
+[*Journal of Visualized Experiments* (223):e68984 · [doi:10.3791/68984](https://doi.org/10.3791/68984)]{.venue}
+:::
+:::
+
+::: {.pub}
+[2024]{.year}
+
+::: {.body}
+[SpliceAPP: an interactive web server to predict splicing errors arising from human mutations]{.ptitle} [Co-first author]{.tag .coral}
+
+[Huang A-C\*, **Su J-Y**\*, Hung Y-J\*, Chiang H-L\*, Chen Y-T, Huang Y-T, Yu C-H A, Lin H-N, Lin C-L]{.authors}
+
+[*BMC Genomics* 25:600 · [doi:10.1186/s12864-024-10512-x](https://doi.org/10.1186/s12864-024-10512-x)]{.venue}
+:::
+:::
+
+::: {.pub}
+[2022]{.year}
+
+::: {.body}
+[Mechanism and modeling of human disease-associated near-exon intronic variants that perturb RNA splicing]{.ptitle} [Co-first author]{.tag .coral}
+
+[Chiang H-L\*, Chen Y-T\*, **Su J-Y**\*, Lin H-N, Yu C-H A, Hung Y-J, Wang Y-L, Huang Y-T, Lin C-L]{.authors}
+
+[*Nature Structural & Molecular Biology* 29:1043–1055 · [doi:10.1038/s41594-022-00844-1](https://doi.org/10.1038/s41594-022-00844-1)]{.venue}
+:::
+:::
+
+## Preprints
+
+::: {.pub .preprint}
+[2024]{.year}
+
+::: {.body}
+[Massively parallel polyribosome profiling reveals translation defects of human disease-relevant UTR mutations]{.ptitle} [Co-first author]{.tag .coral} [Reviewed preprint]{.tag .grey}
+
+[**Su J-Y**\*, Li W-P\*, Kim M\*, Chang Y-C, Chiang H-L, Wang Y-L, Huang A-C, Hsieh Y-T, Chiang Y-H, Ko Y-L, Chiang B-J, Yang C-H, Huang Y-T, Lin C-L]{.authors}
+
+[*eLife* Reviewed Preprint · [RP98814](https://elifesciences.org/reviewed-preprints/98814v3) · *bioRxiv* [doi:10.1101/2024.04.11.589132](https://doi.org/10.1101/2024.04.11.589132)]{.venue}
+:::
+:::
+
+::: {.pub .preprint}
+[2024]{.year}
+
+::: {.body}
+[Deleterious variants contribute minimal excess risk in large-scale testing]{.ptitle} [Co-first author]{.tag .coral} [Preprint]{.tag .grey}
+
+[Huang Y-T\*, Lai E-Y\*, **Su J-Y**\*, Lu H-J\*, Chen Y-L\*, et al.]{.authors}
+
+[*medRxiv* · [doi:10.1101/2024.10.21.24315653](https://doi.org/10.1101/2024.10.21.24315653)]{.venue}
+:::
+:::
+
+## Collaborations
+
+::: {.pub .preprint}
+[2026]{.year}
+
+::: {.body}
+[Structural and functional principles of Hcp-mediated antibacterial toxin delivery by the type VI secretion system]{.ptitle} [Preprint]{.tag .grey}
+
+[Chen P-Y, Chen Y-C, Wang C-H, **Su J-Y**, Lin C-L, Ting S-Y]{.authors}
+
+[*bioRxiv* · [doi:10.64898/2026.06.15.732508](https://doi.org/10.64898/2026.06.15.732508)]{.venue}
+:::
+:::
+
+::: {.pub}
+[2026]{.year}
+
+::: {.body}
+[Cell cycle-specific regulation of centrosome clustering dynamics in cancer cells by the multifunctional kinesin HSET]{.ptitle}
+
+[Chen P-P, Saju A, Wu C-C, Weng T-H, Tsai S-Y, Huang T-L, **Su J-Y**, Lin C-L, Lin Y-C, Ting S-Y, Chen S-H, Hsia K-C]{.authors}
+
+[*Advanced Science* · [doi:10.1002/advs.74651](https://doi.org/10.1002/advs.74651)]{.venue}
+:::
+:::
+
+::: {.pub}
+[2025]{.year}
+
+::: {.body}
+[Single-cell signaling network profiling during redox stress reveals dynamic redox regulation in immune cells]{.ptitle}
+
+[Wang Y-C, Wu P-H, Ting W-C, Wang Y-F, Yang M-H, Su T-H, **Su J-Y**, Sun H-I, Huang W-M, Tsai P-L, et al.]{.authors}
+
+[*Nature Communications* 16 · [doi:10.1038/s41467-025-60727-z](https://doi.org/10.1038/s41467-025-60727-z)]{.venue}
+:::
+:::
+
+::: {.pub}
+[2024]{.year}
+
+::: {.body}
+[Immunometabolic features of natural killer cells are associated with infection outcomes in critical illness]{.ptitle}
+
+[Chung K-P, **Su J-Y**, Wang Y-F, Budiarto BR, Yeh Y-C, Cheng J-C, Keng L-T, Chen Y-J, Lu Y-T, Juan Y-H, et al.]{.authors}
+
+[*Frontiers in Immunology* 15:1334882]{.venue}
+:::
+:::
+
+::: {.pub}
+[2023]{.year}
+
+::: {.body}
+[Hypertension as a novel link for shared heritability in age at menarche and cardiometabolic traits]{.ptitle}
+
+[Fan H-Y, Chien K-L, Huang Y-T, Hsu JB, Chen Y-Y, Lai E-Y, **Su J-Y**, Lu T-P, Li H-Y, Hsu S-Y, et al.]{.authors}
+
+[*The Journal of Clinical Endocrinology & Metabolism* 108(9):2389–2399]{.venue}
+:::
+:::
+
+::: {.pub}
+[2022]{.year}
+
+::: {.body}
+[Effectiveness of entecavir vs tenofovir disoproxil fumarate for functional cure of chronic hepatitis B in an international cohort]{.ptitle}
+
+[Hsu Y-C, Jun DW, Peng C-Y, …, **Su J-Y**, Huang Y-T, …, Nguyen MH]{.authors}
+
+[*Hepatology International* 16(6):1297–1307 · [doi:10.1007/s12072-022-10411-x](https://doi.org/10.1007/s12072-022-10411-x)]{.venue}
+:::
+:::
+
+::: {.pub}
+[2021]{.year}
+
+::: {.body}
+[Estimating the causal effect of embryo transfer day on clinical in vitro fertilization outcomes using propensity score matching]{.ptitle}
+
+[Hsieh H-C, Lee C-I, Lai E-Y, **Su J-Y**, Huang Y-T, Zheng W-L, Chen C-H, Huang C-C, Lin P-Y, Lee M-S, et al.]{.authors}
+
+[*BMC Pregnancy and Childbirth* 21:554]{.venue}
+:::
+:::
+
+::: {.pub}
+[2020]{.year}
+
+::: {.body}
+[Age effect on in vitro fertilization pregnancy mediated by anti-Mullerian hormone (AMH) and modified by follicle stimulating hormone (FSH)]{.ptitle}
+
+[Hsieh H-C, **Su J-Y**, Wang S, Huang Y-T]{.authors}
+
+[*BMC Pregnancy and Childbirth* 20:209]{.venue}
+:::
+:::
+
+::: {.pub}
+[2020]{.year}
+
+::: {.body}
+[Cigarette smoking increases the risk of nasopharyngeal carcinoma through the elevated level of IgA antibody against Epstein-Barr virus capsid antigen: a mediation analysis]{.ptitle}
+
+[Hsu W-L, Chien Y-C, Huang Y-T, Yu KJ, Ko J-Y, Lin C-Y, Tsou Y-A, Leu Y-S, Liao L-J, Chang Y-L, **Su J-Y**, Liu Z, et al., for the GEV-NPC Study Group]{.authors}
+
+[*Cancer Medicine* 9(5):1867–1876 · [doi:10.1002/cam4.2832](https://doi.org/10.1002/cam4.2832)]{.venue}
+:::
+:::
+
+<!-- To add a paper: copy one ::: {.pub} block above and edit the text -->
+
+## Selected presentations
+
+- *Investigating the Pleiotropic Effects of Splice-Affecting Variants on Cancer and Metabolic Diseases.* Poster, 2026 ISI-ISM-ISSAS Joint Conference, Taipei.
+- Poster presentation, AASLD The Liver Meeting 2026, Denver.
+- Poster presentation, 2025 Taiwan RNA Symposium.
+- Research presentation, RNA 2025, the 30th Annual Meeting of the RNA Society, San Diego.

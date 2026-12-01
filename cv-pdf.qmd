@@ -1,0 +1,27 @@
+---
+pagetitle: "Jia-Ying Su | Curriculum Vitae"
+page-layout: full
+body-classes: cv-pdf
+search: false
+---
+
+```{=html}
+<header class="cvh">
+  <div>
+    <div class="cvh-name">Jia-Ying Su <span>蘇家瑩</span></div>
+    <div class="cvh-role">Postdoctoral Scholar</div>
+    <div class="cvh-org">Institute of Statistical Science and Institute of Molecular Biology, Academia Sinica, Taipei, Taiwan</div>
+  </div>
+  <div class="cvh-contact">jysu@stat.sinica.edu.tw<br>dasiav7.github.io<br>ORCID 0000-0001-5934-5458</div>
+</header>
+```
+
+{{< include _cv-content.qmd >}}
+
+# Publications {.cv-part}
+
+[\* indicates equal contribution.]{.cv-footnote}
+
+{{< include _pubs-content.qmd >}}
+
+[Curriculum vitae of Jia-Ying Su. Last updated [auto]{.last-updated}.]{.cv-stamp}
