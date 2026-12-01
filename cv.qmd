@@ -31,17 +31,17 @@ title: "Curriculum Vitae"
 
 ::: {.timeline}
 ::: {.tl-item}
-[Graduated Feb 2025]{.when}
+[Sep 2020 to Feb 2025]{.when}
 
 [PhD, Biomedical Informatics]{.what}
 
 [Taiwan International Graduate Program (TIGP) in Bioinformatics, a joint PhD program of Academia Sinica and National Yang Ming Chiao Tung University. Research at Academia Sinica, degree conferred by the Institute of Biomedical Informatics, National Yang Ming Chiao Tung University]{.where}
 
-[Dissertation on how UTR mutations change RNA stability and translation, using massively parallel reporter assays and LASSO modeling. Advisors: Dr. Chien-Ling Lin and Dr. Yen-Tsung Huang.]{.note}
+[Dissertation in three studies on how genetic variants affect RNA regulation and disease risk: near-exon intronic variants and RNA splicing, UTR variants and RNA stability, and the population-level disease risk of deleterious variants in TPMI. Advisors: Dr. Chien-Ling Lin and Dr. Yen-Tsung Huang.]{.note}
 :::
 
 ::: {.tl-item}
-[Graduated Jan 2018]{.when}
+[2015 to Jan 2018]{.when}
 
 [MS, Epidemiology and Preventive Medicine]{.what}
 
@@ -49,7 +49,7 @@ title: "Curriculum Vitae"
 :::
 
 ::: {.tl-item}
-[Graduated Jun 2015]{.when}
+[2011 to Jun 2015]{.when}
 
 [BS, Public Health]{.what}
 
@@ -120,7 +120,42 @@ title: "Curriculum Vitae"
 
 ## Skills
 
-R, Shiny, Quarto, PLINK, bcftools, survival and mediation modeling, GWAS, Mendelian randomization, MPRA and proteomics data analysis
+::: {.cards}
+::: {.card-x}
+### Programming and tools
+R (Shiny, ggplot2, Quarto), Bash, Git and GitHub, LaTeX, SQLite, conda environments
+:::
+
+::: {.card-x}
+### Linux and servers
+Linux (Ubuntu) administration for multi-user compute servers: accounts, software environments, storage, and troubleshooting for the lab
+:::
+
+::: {.card-x}
+### Statistical genetics
+GWAS, PLINK, bcftools, penalized regression (LASSO, elastic net), inverse probability weighting, Mendelian randomization
+:::
+
+::: {.card-x}
+### Survival and causal inference
+Cox and multistate models, left truncation, semicompeting risks, causal and high-dimensional mediation analysis
+:::
+
+::: {.card-x}
+### Functional genomics
+Massively parallel reporter and splicing assays, polyribosome profiling, SpliceAI, variant effect prediction models
+:::
+
+::: {.card-x}
+### Proteomics and clustering
+DIA mass spectrometry analysis (DIA-NN, Spectronaut, msqrob2), UMAP and HDBSCAN clustering
+:::
+
+::: {.card-x}
+### Biobank data
+Taiwan Precision Medicine Initiative (TPMI), Taiwan Biobank (TWB), UK Biobank, linked electronic health records
+:::
+:::
 
 ## Contact
 

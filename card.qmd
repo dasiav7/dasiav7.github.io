@@ -1,5 +1,5 @@
 ---
-pagetitle: "Jia-Ying Su 蘇家瑩 | Digital business card"
+pagetitle: "Jia-Ying Su | Digital business card"
 description-meta: "Postdoctoral Scholar, Academia Sinica. Statistical genetics and RNA biology."
 page-layout: article
 body-classes: home card-page

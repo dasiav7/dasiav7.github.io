@@ -8,6 +8,7 @@ project:
     - card-icon-180.png
     - card-preview.png
     - icon.png
+    - logo.svg
     - og-card.png
 
 website:
@@ -19,6 +20,8 @@ website:
   twitter-card: true
   description: "Postdoctoral researcher in statistical genetics and RNA biology at Academia Sinica"
   navbar:
+    logo: logo.svg
+    logo-alt: "JS logo"
     right:
       - text: "About"
         href: index.qmd

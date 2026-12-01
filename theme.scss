@@ -177,3 +177,5 @@ main h2 {
   a::after { content: "›"; color: #9aa5b1; font-size: 1.2rem; line-height: 1; }
   a:hover { background: #f4f7f6; color: #0f766e; }
 }
+
+.navbar-brand img, .navbar-logo { width: 34px; height: 34px; max-height: 34px; border-radius: 8px; margin-right: .5rem; }

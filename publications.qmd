@@ -119,6 +119,18 @@ title: "Publications"
 :::
 
 ::: {.pub}
+[2024]{.year}
+
+::: {.body}
+[Immunometabolic features of natural killer cells are associated with infection outcomes in critical illness]{.ptitle}
+
+[Chung K-P, **Su J-Y**, Wang Y-F, Budiarto BR, Yeh Y-C, Cheng J-C, Keng L-T, Chen Y-J, Lu Y-T, Juan Y-H, et al.]{.authors}
+
+[*Frontiers in Immunology* 15:1334882]{.venue}
+:::
+:::
+
+::: {.pub}
 [2023]{.year}
 
 ::: {.body}

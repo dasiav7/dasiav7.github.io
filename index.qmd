@@ -1,5 +1,5 @@
 ---
-pagetitle: "Jia-Ying Su 蘇家瑩"
+pagetitle: "Jia-Ying Su"
 page-layout: article
 body-classes: home
 ---
@@ -93,17 +93,17 @@ Quantitative mass spectrometry analysis of cellular differentiation.
 
 ::: {.timeline}
 ::: {.tl-item}
-[Graduated Feb 2025]{.when}
+[Sep 2020 to Feb 2025]{.when}
 
 [PhD, Biomedical Informatics]{.what}
 
 [Taiwan International Graduate Program (TIGP) in Bioinformatics, a joint PhD program of Academia Sinica and National Yang Ming Chiao Tung University. Research at Academia Sinica, degree conferred by the Institute of Biomedical Informatics, National Yang Ming Chiao Tung University]{.where}
 
-[Dissertation on how UTR mutations change RNA stability and translation, using massively parallel reporter assays and LASSO modeling. Advisors: Dr. Chien-Ling Lin and Dr. Yen-Tsung Huang.]{.note}
+[Dissertation in three studies on how genetic variants affect RNA regulation and disease risk: near-exon intronic variants and RNA splicing, UTR variants and RNA stability, and the population-level disease risk of deleterious variants in TPMI. Advisors: Dr. Chien-Ling Lin and Dr. Yen-Tsung Huang.]{.note}
 :::
 
 ::: {.tl-item}
-[Graduated Jan 2018]{.when}
+[2015 to Jan 2018]{.when}
 
 [MS, Epidemiology and Preventive Medicine]{.what}
 
@@ -111,7 +111,7 @@ Quantitative mass spectrometry analysis of cellular differentiation.
 :::
 
 ::: {.tl-item}
-[Graduated Jun 2015]{.when}
+[2011 to Jun 2015]{.when}
 
 [BS, Public Health]{.what}
 
