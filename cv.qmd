@@ -37,7 +37,7 @@ title: "Curriculum Vitae"
 
 [Taiwan International Graduate Program (TIGP) in Bioinformatics, a joint PhD program of Academia Sinica and National Yang Ming Chiao Tung University. Research at Academia Sinica, degree conferred by the Institute of Biomedical Informatics, National Yang Ming Chiao Tung University]{.where}
 
-[Dissertation in three studies on how genetic variants affect RNA regulation and disease risk: near-exon intronic variants and RNA splicing, UTR variants and RNA stability, and the population-level disease risk of deleterious variants in TPMI. Advisors: Dr. Chien-Ling Lin and Dr. Yen-Tsung Huang.]{.note}
+[Dissertation: *Functional Annotation of Genetic Variants in Non-Coding Regions and Pathogenic Contexts*. Three studies: near-exon intronic variants and RNA splicing, UTR variants and RNA stability, and the population-level disease risk of deleterious variants in TPMI. Advisors: Dr. Chien-Ling Lin and Dr. Yen-Tsung Huang.]{.note}
 :::
 
 ::: {.tl-item}
