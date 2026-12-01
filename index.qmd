@@ -88,21 +88,35 @@ Quantitative mass spectrometry analysis of cellular differentiation.
 
 :::
 
-## Education
+## Education and experience
 
 ::: {.timeline}
 ::: {.tl-item}
-[Graduated Feb 2025]{.when}
+[2025 to present]{.when}
 
-[PhD, Biomedical Informatics]{.what}
+[Postdoctoral Researcher]{.what}
 
-[National Yang Ming Chiao Tung University, joint program with Academia Sinica (Taiwan International Graduate Program, Bioinformatics)]{.where}
-
-[Dissertation on how UTR mutations change RNA stability and translation, using massively parallel reporter assays and LASSO modeling. Advisors: Dr. Chien-Ling Lin and Dr. Yen-Tsung Huang.]{.note}
+[Institute of Statistical Science and Institute of Molecular Biology, Academia Sinica, Taipei. Advisors: Dr. Yen-Tsung Huang and Dr. Chien-Ling Lin]{.where}
 :::
 
 ::: {.tl-item}
-[Graduated Jan 2018]{.when}
+[2020 to 2025]{.when}
+
+[PhD, Bioinformatics Program, Taiwan International Graduate Program (TIGP)]{.what}
+
+[Joint PhD program of Academia Sinica and National Yang Ming Chiao Tung University. Research carried out at Academia Sinica, degree conferred by the Institute of Biomedical Informatics, National Yang Ming Chiao Tung University, in February 2025]{.where}
+:::
+
+::: {.tl-item}
+[2018 to 2020]{.when}
+
+[Research Assistant]{.what}
+
+[Dr. Yen-Tsung Huang's group, Institute of Statistical Science, Academia Sinica, Taipei]{.where}
+:::
+
+::: {.tl-item}
+[Graduated January 2018]{.when}
 
 [MS, Epidemiology and Preventive Medicine]{.what}
 
@@ -110,11 +124,10 @@ Quantitative mass spectrometry analysis of cellular differentiation.
 :::
 
 ::: {.tl-item}
-[Graduated Jun 2015]{.when}
+[Graduated June 2015]{.when}
 
 [BS, Public Health]{.what}
 
 [China Medical University]{.where}
 :::
-
 :::
