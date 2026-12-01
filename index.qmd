@@ -55,13 +55,6 @@ How mutations in untranslated regions change RNA stability and translation.
 ### Causal inference
 Survival and mediation analysis, and Mendelian randomization in biobank cohorts.
 :::
-
-::: {.card-x}
-[🔬]{.emoji}
-
-### Proteomics
-Quantitative mass spectrometry analysis of cellular differentiation.
-:::
 :::
 
 ## Experience

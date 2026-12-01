@@ -147,8 +147,8 @@ Massively parallel reporter and splicing assays, polyribosome profiling, SpliceA
 :::
 
 ::: {.card-x}
-### Proteomics and clustering
-DIA mass spectrometry analysis (DIA-NN, Spectronaut, msqrob2), UMAP and HDBSCAN clustering
+### Clustering methods
+Hierarchical clustering, UMAP, HDBSCAN
 :::
 
 ::: {.card-x}
