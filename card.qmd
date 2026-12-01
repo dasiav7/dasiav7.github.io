@@ -1,77 +1,100 @@
 ---
 pagetitle: "Jia-Ying Su 蘇家瑩 | Digital business card"
-description: "Postdoctoral Scholar at Academia Sinica. Statistical genetics and RNA biology."
+description-meta: "Postdoctoral Scholar, Academia Sinica. Statistical genetics and RNA biology."
 page-layout: article
-image: og-card.png
 body-classes: home card-page
+include-in-header:
+  text: |
+    <meta property="og:type" content="profile">
+    <meta property="og:title" content="Jia-Ying Su 蘇家瑩">
+    <meta property="og:description" content="Postdoctoral Scholar, Academia Sinica. Statistical genetics and RNA biology. Tap to save my contact.">
+    <meta property="og:url" content="https://dasiav7.github.io/card.html">
+    <meta property="og:image" content="https://dasiav7.github.io/card-preview.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:image" content="https://dasiav7.github.io/card-preview.png">
+    <link rel="apple-touch-icon" href="card-icon-180.png">
+    <link rel="manifest" href="card.webmanifest">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="My Card">
+    <meta name="theme-color" content="#14213d">
 ---
 
 ```{=html}
 <div class="bc-wrap">
-  <!-- The card itself: tap to flip between the front and the QR side -->
-  <button class="bc" id="bc" type="button" aria-label="Business card of Jia-Ying Su. Tap to flip and show the QR code">
-    <span class="bc-inner">
-      <span class="bc-face bc-front">
-        <img class="bc-photo" src="https://github.com/dasiav7.png?size=300" alt="">
-        <span class="bc-id">
-          <span class="bc-name">Jia-Ying Su</span>
-          <span class="bc-zh">蘇家瑩</span>
-          <span class="bc-role">Postdoctoral Scholar</span>
-        </span>
-        <span class="bc-foot">
-          <span class="bc-org">Institute of Statistical Science<br>Institute of Molecular Biology<br>Academia Sinica, Taipei</span>
-          <span class="bc-contact">jysu@as.edu.tw<br>dasiav7.github.io</span>
-        </span>
-      </span>
-      <span class="bc-face bc-back">
+  <!-- The card: tap to flip between the front and the QR side -->
+  <div class="bc" id="bc" role="button" tabindex="0" aria-label="Business card. Tap to flip and show the QR code.">
+    <div class="bc-inner">
+      <div class="bc-face bc-front">
+        <img class="bc-photo" src="https://github.com/dasiav7.png?size=300" alt="" onerror="this.style.display='none'">
+        <div class="bc-id">
+          <div class="bc-name">Jia-Ying Su</div>
+          <div class="bc-zh">蘇家瑩 博士</div>
+          <div class="bc-role">Postdoctoral Scholar</div>
+        </div>
+        <div class="bc-foot">
+          <div class="bc-org">Institute of Statistical Science<br>Institute of Molecular Biology<br>Academia Sinica, Taipei</div>
+          <div class="bc-contact">jysu@as.edu.tw<br>dasiav7.github.io</div>
+        </div>
+      </div>
+      <div class="bc-face bc-back">
         <img class="bc-qr" src="card-qr.svg" alt="QR code that opens this card">
-        <span class="bc-backtext"><strong>Jia-Ying Su 蘇家瑩</strong><br>Scan to open my card<br>and save my contact</span>
-      </span>
-    </span>
-  </button>
-  <p class="bc-hint">Tap the card to flip it</p>
+        <div class="bc-back-text">
+          <div class="bc-name">Jia-Ying Su</div>
+          <div class="bc-zh">蘇家瑩</div>
+          <div class="bc-scan">Scan to save my contact</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p class="bc-hint" id="bc-hint">Tap the card to show the QR code</p>
 
   <div class="bc-actions">
-    <button class="bc-btn solid" id="bc-share" type="button">Share this card</button>
-    <button class="bc-btn solid alt" id="bc-send" type="button">Send my contact</button>
-    <a class="bc-btn" href="jia-ying-su.vcf" download>Save to contacts</a>
-    <a class="bc-btn" href="mailto:jysu@as.edu.tw">Email</a>
-    <a class="bc-btn" href="index.html">Website</a>
-    <a class="bc-btn" href="publications.html">Publications</a>
-    <a class="bc-btn" href="https://scholar.google.com/citations?user=TPh17sEAAAAJ">Google Scholar</a>
-    <a class="bc-btn" href="https://github.com/dasiav7">GitHub</a>
+    <a class="bc-btn solid wide" href="jia-ying-su.vcf">Save contact</a>
+    <button class="bc-btn" id="bc-share" type="button">Share link</button>
+    <button class="bc-btn" id="bc-send" type="button">Send contact</button>
   </div>
-  <p class="bc-status" id="bc-status" role="status"></p>
+
+  <div class="bc-links">
+    <a href="mailto:jysu@as.edu.tw">Email</a>
+    <a href="index.html">Website</a>
+    <a href="publications.html">Publications</a>
+    <a href="https://scholar.google.com/citations?user=TPh17sEAAAAJ">Google Scholar</a>
+    <a href="https://github.com/dasiav7">GitHub</a>
+    <a href="https://orcid.org/0000-0001-5934-5458">ORCID</a>
+  </div>
 </div>
 
 <script>
-// Flip the card
-const card = document.getElementById("bc");
-card.addEventListener("click", () => card.classList.toggle("flipped"));
+// Flip the card on tap or keyboard
+const bc = document.getElementById("bc"), hint = document.getElementById("bc-hint");
+function flip() {
+  const back = bc.classList.toggle("flipped");
+  hint.textContent = back ? "Tap the card to go back" : "Tap the card to show the QR code";
+}
+bc.addEventListener("click", flip);
+bc.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flip(); } });
 
-const CARD_URL = "https://dasiav7.github.io/card.html";
-const say = (t) => { document.getElementById("bc-status").textContent = t; };
-const copyLink = async (msg) => {
-  try { await navigator.clipboard.writeText(CARD_URL); say(msg); }
-  catch (e) { say("Copy this link: " + CARD_URL); }
-};
-
-// Share the link through the phone share sheet (AirDrop, Messages, LINE, Mail)
-document.getElementById("bc-share").addEventListener("click", async () => {
-  if (navigator.share) {
-    try { await navigator.share({ title: "Jia-Ying Su 蘇家瑩", text: "Jia-Ying Su, Postdoctoral Scholar at Academia Sinica", url: CARD_URL }); }
-    catch (e) { /* share sheet closed */ }
-  } else { copyLink("Link copied. Paste it anywhere to share."); }
+// Share through the phone's own share sheet (AirDrop, Messages, LINE); copy the link elsewhere
+const shareBtn = document.getElementById("bc-share");
+shareBtn.addEventListener("click", async () => {
+  const data = { title: "Jia-Ying Su 蘇家瑩", text: "Jia-Ying Su, Postdoctoral Scholar at Academia Sinica", url: "https://dasiav7.github.io/card.html" };
+  try {
+    if (navigator.share) { await navigator.share(data); }
+    else { await navigator.clipboard.writeText(data.url); shareBtn.textContent = "Link copied"; setTimeout(() => shareBtn.textContent = "Share link", 2000); }
+  } catch (e) { /* share sheet closed */ }
 });
 
-// Send the contact file itself, so the receiver can add it to Contacts in one tap
-document.getElementById("bc-send").addEventListener("click", async () => {
+// Send the contact file itself (AirDrop, Messages, LINE); the receiver gets a ready contact
+const sendBtn = document.getElementById("bc-send");
+sendBtn.addEventListener("click", async () => {
   try {
     const blob = await (await fetch("jia-ying-su.vcf")).blob();
     const file = new File([blob], "Jia-Ying Su.vcf", { type: "text/vcard" });
-    if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file] }); return; }
-  } catch (e) { if (e && e.name === "AbortError") return; }
-  window.location.href = "jia-ying-su.vcf";
+    if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file] }); }
+    else { location.href = "jia-ying-su.vcf"; }
+  } catch (e) { /* share sheet closed */ }
 });
 </script>
 ```

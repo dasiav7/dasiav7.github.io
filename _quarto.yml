@@ -3,8 +3,10 @@ project:
   resources:
     - jia-ying-su.vcf
     - card-qr.svg
-    - icon.png
-    - og-card.png
+    - card.webmanifest
+    - card-icon-512.png
+    - card-icon-180.png
+    - card-preview.png
 
 website:
   title: "Jia-Ying Su"

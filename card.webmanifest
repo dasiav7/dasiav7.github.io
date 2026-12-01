@@ -1,0 +1,21 @@
+{
+  "name": "Jia-Ying Su card",
+  "short_name": "My Card",
+  "start_url": "/card.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#14213d",
+  "theme_color": "#14213d",
+  "icons": [
+    {
+      "src": "card-icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "card-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
