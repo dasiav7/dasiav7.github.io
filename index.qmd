@@ -11,7 +11,7 @@ body-classes: home
 ::: {.hero-text}
 [Statistical genetics · RNA biology]{.eyebrow}
 
-<h1>Jia-Ying Su <span class="zh">蘇家瑩</span></h1>
+<h1>Jia-Ying Su <span class="name-sub"><span class="zh">蘇家瑩</span><span class="aka">Joy</span></span></h1>
 
 [Postdoctoral researcher at Academia Sinica. I study how genetic variants that act on RNA shape human disease, from high-throughput assays to biobank-scale statistics.]{.lead}
 
@@ -27,7 +27,7 @@ body-classes: home
 
 ## About me
 
-I'm Jia-Ying Su, a postdoctoral researcher at Academia Sinica in Taipei, Taiwan, working jointly in the Institute of Statistical Science and the Institute of Molecular Biology with Dr. Yen-Tsung Huang and Dr. Chien-Ling Lin.
+Hi, I'm Joy. My full name is Jia-Ying Su, and I'm a postdoctoral researcher at Academia Sinica in Taipei, Taiwan, working jointly in the Institute of Statistical Science and the Institute of Molecular Biology with Dr. Yen-Tsung Huang and Dr. Chien-Ling Lin.
 
 My work connects massively parallel functional assays with statistical genetics in large biobanks, mainly the Taiwan Precision Medicine Initiative (TPMI), Taiwan Biobank (TWB) and UK Biobank, to find out which noncoding variants matter for disease and why.
 

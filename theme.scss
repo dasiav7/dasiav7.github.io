@@ -309,3 +309,15 @@ body:not(.cv-pdf) .skill-list {
 }
 .more-pubs[open] > summary { .when-closed { display: none; } .when-open { display: inline; } &::after { content: "\2212"; } }
 .cv-pdf .more-pubs > summary { display: none; }
+
+/* "Joy" next to the name in the hero */
+.hero .name-sub { white-space: nowrap; }
+.hero .aka {
+  display: inline-block; vertical-align: middle; margin-left: .7rem; padding: .12rem .85rem; border-radius: 999px;
+  font-family: "Inter", sans-serif; font-size: 1rem; font-weight: 600; letter-spacing: .02em; line-height: 1.5;
+  color: #14213d; background: #99f6e4;
+}
+@media (max-width: 640px) {
+  .hero .name-sub { display: block; margin-top: .4rem; }
+  .hero .name-sub .zh { display: inline; margin: 0; }
+}
