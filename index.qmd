@@ -33,7 +33,7 @@ My work connects massively parallel functional assays with statistical genetics 
 
 ## What I work on
 
-::: {.cards}
+::: {.cards .cards-3}
 ::: {.card-x}
 [🧬]{.emoji}
 

@@ -1,6 +1,6 @@
 ## Skills
 
-::: {.cards}
+::: {.cards .skill-list}
 ::: {.card-x}
 ### Programming and tools
 R (Shiny, ggplot2, Quarto), Bash, Git and GitHub, LaTeX, SQLite, conda environments

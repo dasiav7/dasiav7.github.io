@@ -1,5 +1,4 @@
 /*-- scss:defaults --*/
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap');
 
 $ink: #14213d;
 $teal: #0f766e;
@@ -10,7 +9,7 @@ $body-bg: $paper;
 $body-color: #2b3345;
 $primary: $teal;
 $link-color: $teal;
-$font-family-sans-serif: "Inter", "Noto Sans TC", system-ui, sans-serif;
+$font-family-sans-serif: "Inter", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", system-ui, sans-serif;
 $headings-font-family: "Fraunces", Georgia, serif;
 $headings-color: $ink;
 $navbar-bg: rgba(251, 250, 247, 0.9);
@@ -20,6 +19,14 @@ $footer-bg: $ink;
 $footer-fg: #c9d1e3;
 
 /*-- scss:rules --*/
+/* Fonts are hosted with the site, so pages and the PDF look the same everywhere */
+@font-face { font-family: "Fraunces"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("/fonts/fraunces-latin-opsz-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("/fonts/inter-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-style: italic; font-weight: 100 900; font-display: swap; src: url("/fonts/inter-latin-wght-italic.woff2") format("woff2"); }
+/* Traditional Chinese glyphs used on this site (subset of Noto Sans TC) */
+@font-face { font-family: "Noto Sans TC"; font-style: normal; font-weight: 400; font-display: swap; src: url("/fonts/noto-sans-tc-site-400.woff2") format("woff2"); }
+@font-face { font-family: "Noto Sans TC"; font-style: normal; font-weight: 500 700; font-display: swap; src: url("/fonts/noto-sans-tc-site-500.woff2") format("woff2"); }
+
 body { line-height: 1.75; }
 .navbar { backdrop-filter: blur(10px); border-bottom: 1px solid rgba(20, 33, 61, 0.08); }
 .navbar-brand { font-family: "Fraunces", serif; font-weight: 700; font-size: 1.25rem; }
@@ -52,7 +59,7 @@ main h2 {
 .hero .hero-text { flex: 1; min-width: 260px; }
 .hero .eyebrow { display: block; letter-spacing: .18em; text-transform: uppercase; font-size: .78rem; font-weight: 600; color: #99f6e4; margin-bottom: .6rem; }
 .hero h1 { color: #fff; font-size: 3.1rem; line-height: 1.1; margin: 0 0 .3rem; }
-.hero .zh { font-size: 1.3rem; opacity: .85; margin-left: .5rem; font-family: "Noto Sans TC", sans-serif; font-weight: 400; }
+.hero .zh { font-size: 1.3rem; opacity: .85; margin-left: .5rem; font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif; font-weight: 400; }
 .hero .lead { display: block; font-size: 1.12rem; opacity: .92; max-width: 34rem; margin: .9rem 0 1.4rem; }
 .hero .btn-row a {
   display: inline-block; margin: 0 .5rem .5rem 0; padding: .5rem 1.1rem;
@@ -152,7 +159,7 @@ main h2 {
 .bc-front { padding: 7% 7% 6%; display: flex; flex-direction: column; justify-content: space-between; }
 .bc-photo { position: absolute; top: 9%; right: 7%; width: 23%; aspect-ratio: 1; object-fit: cover; border-radius: 50%; border: 3px solid rgba(255, 255, 255, .9); box-shadow: 0 8px 20px rgba(0, 0, 0, .35); }
 .bc-name { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: clamp(1.45rem, 7.2vw, 2.05rem); line-height: 1.05; letter-spacing: -.01em; }
-.bc-zh { font-family: "Noto Sans TC", sans-serif; font-size: clamp(.82rem, 3.6vw, 1rem); letter-spacing: .14em; opacity: .88; margin-top: .3em; }
+.bc-zh { font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif; font-size: clamp(.82rem, 3.6vw, 1rem); letter-spacing: .14em; opacity: .88; margin-top: .3em; }
 .bc-role { font-weight: 600; font-size: clamp(.8rem, 3.5vw, .98rem); color: #99f6e4; margin-top: .55em; }
 .bc-foot { font-size: clamp(.62rem, 2.75vw, .78rem); line-height: 1.5; }
 .bc-org { white-space: nowrap; }
@@ -209,7 +216,7 @@ main h2 {
 
   .cvh { display: flex; justify-content: space-between; align-items: flex-end; gap: 10mm; padding-bottom: 4mm; margin-bottom: 1mm; border-bottom: 1.2mm solid transparent; border-image: linear-gradient(90deg, #0f4c5c, #2a9d8f 55%, #e76f51) 1; }
   .cvh-name { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: 27pt; line-height: 1.05; color: #14213d; }
-  .cvh-name span { font-family: "Noto Sans TC", sans-serif; font-weight: 400; font-size: 12pt; letter-spacing: .12em; color: #5c677d; margin-left: 2mm; }
+  .cvh-name span { font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif; font-weight: 400; font-size: 12pt; letter-spacing: .12em; color: #5c677d; margin-left: 2mm; }
   .cvh-role { font-weight: 600; font-size: 11pt; color: #0f766e; margin-top: 2mm; }
   .cvh-org { color: #374151; }
   .cvh-contact { text-align: right; white-space: nowrap; font-size: 9pt; line-height: 1.55; color: #374151; }
@@ -244,4 +251,45 @@ main h2 {
   ul { margin: 0; padding-left: 5mm; }
   li { font-size: 9.2pt; margin-bottom: .8mm; max-width: none; }
   .cv-stamp { display: block; margin-top: 7mm; padding-top: 2mm; border-top: .2mm solid #cbd5e1; font-size: 8pt; color: #6b7280; text-align: right; }
+}
+
+/* ---- Review pass: layout refinements for desktop and phones ---- */
+/* Home: three topic cards share one row on wide screens */
+.cards.cards-3 { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+
+/* CV skills as a compact two-column list instead of seven separate cards */
+body:not(.cv-pdf) .skill-list {
+  display: block; background: #fff; border: 1px solid rgba(20, 33, 61, .08); border-radius: 18px; padding: .4rem 1.5rem; box-shadow: 0 10px 30px -22px rgba(20, 33, 61, .45);
+  .card-x { display: grid; grid-template-columns: 13rem 1fr; gap: .2rem 1.5rem; background: none; border: 0; border-radius: 0; box-shadow: none; padding: .95rem 0; margin: 0; border-top: 1px solid rgba(20, 33, 61, .08); }
+  .card-x:first-child { border-top: 0; }
+  .card-x:hover { transform: none; box-shadow: none; }
+  .card-x h3 { font-size: 1.02rem; margin: 0; line-height: 1.4; }
+  .card-x p { margin: 0; font-size: .95rem; line-height: 1.6; }
+}
+
+/* Card page fills the screen with one continuous background */
+.card-page { min-height: 100vh; background-attachment: fixed; }
+
+@media (max-width: 640px) {
+  /* Hero: keep the Chinese name together on its own line */
+  .hero .zh { display: block; margin: .35rem 0 0; white-space: nowrap; }
+  .hero .kicker, .hero .eyebrow { letter-spacing: .12em; }
+  /* CV: button first, date underneath */
+  .cv-bar { flex-direction: column; align-items: flex-start; gap: .7rem; }
+  .cv-download { width: 100%; text-align: center; }
+  body:not(.cv-pdf) .skill-list { padding: .2rem 1.1rem; }
+  body:not(.cv-pdf) .skill-list .card-x { grid-template-columns: 1fr; padding: .85rem 0; }
+  /* Publications: tighter text so the list is quicker to scroll */
+  .pub { padding: 1.1rem 1.15rem; margin: .8rem 0; }
+  .pub .ptitle { font-size: 1.02rem; line-height: 1.4; }
+  .pub .authors, .pub .venue { font-size: .88rem; line-height: 1.55; }
+  .pub p { line-height: 1.5; }
+  /* Footer: one slim bar */
+  .nav-footer { padding: 1rem 1rem; min-height: 0; }
+  .nav-footer { display: block; }
+  .nav-footer .nav-footer-left, .nav-footer .nav-footer-right { display: none; }
+  .nav-footer .nav-footer-center { margin: 0; padding: 0; }
+  .nav-footer .nav-footer-center p, .nav-footer .nav-footer-center .footer-items { margin: 0; }
+  .nav-footer .nav-footer-left, .nav-footer .nav-footer-right { min-height: 0; padding: 0; }
+  .nav-footer .nav-footer-center { min-height: 0; }
 }

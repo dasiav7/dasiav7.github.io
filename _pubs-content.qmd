@@ -252,7 +252,7 @@
 [2019]{.year}
 
 ::: {.body}
-[HDMV: visualization for high-dimensional mediation effects]{.ptitle} [Oral and poster]{.tag .grey} [Award]{.tag .coral}
+[HDMV: visualization for high-dimensional mediation effects]{.ptitle} [Poster and flash talk]{.tag .grey} [Award]{.tag .coral}
 
 [**Su J-Y**, Lai E-Y, Chen C-H, Huang Y-T]{.authors}
 

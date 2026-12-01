@@ -10,6 +10,7 @@ project:
     - icon.png
     - logo.svg
     - og-card.png
+    - "fonts/*.woff2"
     - Jia-Ying-Su-CV.pdf
 
 website:
