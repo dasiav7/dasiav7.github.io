@@ -1,6 +1,7 @@
 ---
 pagetitle: "Jia-Ying Su 蘇家瑩"
 page-layout: article
+body-classes: home
 ---
 
 ::: {.hero}

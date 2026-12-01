@@ -127,3 +127,6 @@ main h2 {
   .quarto-title-meta { display: none; }
 }
 @media (max-width: 600px) { #title-block-header { padding: 2rem 1.5rem; } #title-block-header h1.title { font-size: 2.1rem; } }
+
+/* The home page has its own hero, so no title card there */
+.home #title-block-header { display: none; }
