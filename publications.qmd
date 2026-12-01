@@ -7,18 +7,6 @@ title: "Publications"
 ## Journal articles
 
 ::: {.pub}
-[2026]{.year}
-
-::: {.body}
-[Cell cycle-specific regulation of centrosome clustering dynamics in cancer cells by the multifunctional kinesin HSET]{.ptitle}
-
-[Chen P-P, Saju A, Wu C-C, …, **Su J-Y**, …, Hsia K-C]{.authors}
-
-[*Advanced Science*]{.venue}
-:::
-:::
-
-::: {.pub}
 [2025]{.year}
 
 ::: {.body}
@@ -43,18 +31,6 @@ title: "Publications"
 :::
 
 ::: {.pub}
-[2025]{.year}
-
-::: {.body}
-[Single-cell signaling network profiling during redox stress reveals dynamic redox regulation in immune cells]{.ptitle}
-
-[Wang Y-C, Wu P-H, Ting W-C, …, **Su J-Y**, …, Chen S-Y]{.authors}
-
-[*Nature Communications* 16 · [doi:10.1038/s41467-025-60727-z](https://doi.org/10.1038/s41467-025-60727-z)]{.venue}
-:::
-:::
-
-::: {.pub}
 [2024]{.year}
 
 ::: {.body}
@@ -67,18 +43,6 @@ title: "Publications"
 :::
 
 ::: {.pub}
-[2023]{.year}
-
-::: {.body}
-[Hypertension as a novel link for shared heritability in age at menarche and cardiometabolic traits]{.ptitle}
-
-[Fan H-Y, Chien K-L, Huang Y-T, Hsu JB, Chen Y-Y, Lai E-Y, **Su J-Y**, Lu T-P, Li H-Y, Hsu S-Y, et al.]{.authors}
-
-[*The Journal of Clinical Endocrinology & Metabolism* 108(9):2389–2399]{.venue}
-:::
-:::
-
-::: {.pub}
 [2022]{.year}
 
 ::: {.body}
@@ -87,6 +51,82 @@ title: "Publications"
 [Chiang H-L\*, Chen Y-T\*, **Su J-Y**\*, Lin H-N, Yu C-H A, Hung Y-J, Wang Y-L, Huang Y-T, Lin C-L]{.authors}
 
 [*Nature Structural & Molecular Biology* 29:1043–1055 · [doi:10.1038/s41594-022-00844-1](https://doi.org/10.1038/s41594-022-00844-1)]{.venue}
+:::
+:::
+
+## Preprints
+
+::: {.pub .preprint}
+[2024]{.year}
+
+::: {.body}
+[Massively parallel polyribosome profiling reveals translation defects of human disease-relevant UTR mutations]{.ptitle} [Co-first author]{.tag .coral} [Reviewed preprint]{.tag .grey}
+
+[**Su J-Y**\*, Li W-P\*, Kim M\*, Chang Y-C, Chiang H-L, Wang Y-L, Huang A-C, Hsieh Y-T, Chiang Y-H, Ko Y-L, Chiang B-J, Yang C-H, Huang Y-T, Lin C-L]{.authors}
+
+[*eLife* Reviewed Preprint · [RP98814](https://elifesciences.org/reviewed-preprints/98814v3) · *bioRxiv* [doi:10.1101/2024.04.11.589132](https://doi.org/10.1101/2024.04.11.589132)]{.venue}
+:::
+:::
+
+::: {.pub .preprint}
+[2024]{.year}
+
+::: {.body}
+[Deleterious variants contribute minimal excess risk in large-scale testing]{.ptitle} [Co-first author]{.tag .coral} [Preprint]{.tag .grey}
+
+[Huang Y-T\*, Lai E-Y\*, **Su J-Y**\*, Lu H-J\*, Chen Y-L\*, et al.]{.authors}
+
+[*medRxiv* · [doi:10.1101/2024.10.21.24315653](https://doi.org/10.1101/2024.10.21.24315653)]{.venue}
+:::
+:::
+
+## Collaborations
+
+::: {.pub .preprint}
+[2026]{.year}
+
+::: {.body}
+[Structural and functional principles of Hcp-mediated antibacterial toxin delivery by the type VI secretion system]{.ptitle} [Preprint]{.tag .grey}
+
+[Chen P-Y, Chen Y-C, Wang C-H, …, **Su J-Y**, …, Ting S-Y]{.authors}
+
+[*bioRxiv* · [doi:10.64898/2026.06.15.732508](https://doi.org/10.64898/2026.06.15.732508)]{.venue}
+:::
+:::
+
+::: {.pub}
+[2026]{.year}
+
+::: {.body}
+[Cell cycle-specific regulation of centrosome clustering dynamics in cancer cells by the multifunctional kinesin HSET]{.ptitle}
+
+[Chen P-P, Saju A, Wu C-C, …, **Su J-Y**, …, Hsia K-C]{.authors}
+
+[*Advanced Science* · [doi:10.1002/advs.74651](https://doi.org/10.1002/advs.74651)]{.venue}
+:::
+:::
+
+::: {.pub}
+[2025]{.year}
+
+::: {.body}
+[Single-cell signaling network profiling during redox stress reveals dynamic redox regulation in immune cells]{.ptitle}
+
+[Wang Y-C, Wu P-H, Ting W-C, …, **Su J-Y**, …, Chen S-Y]{.authors}
+
+[*Nature Communications* 16 · [doi:10.1038/s41467-025-60727-z](https://doi.org/10.1038/s41467-025-60727-z)]{.venue}
+:::
+:::
+
+::: {.pub}
+[2023]{.year}
+
+::: {.body}
+[Hypertension as a novel link for shared heritability in age at menarche and cardiometabolic traits]{.ptitle}
+
+[Fan H-Y, Chien K-L, Huang Y-T, Hsu JB, Chen Y-Y, Lai E-Y, **Su J-Y**, Lu T-P, Li H-Y, Hsu S-Y, et al.]{.authors}
+
+[*The Journal of Clinical Endocrinology & Metabolism* 108(9):2389–2399]{.venue}
 :::
 :::
 
@@ -132,47 +172,9 @@ title: "Publications"
 ::: {.body}
 [Cigarette smoking increases the risk of nasopharyngeal carcinoma through the elevated level of IgA antibody against Epstein-Barr virus capsid antigen: a mediation analysis]{.ptitle}
 
-[Hsu W-L, Chien Y-C, Huang Y-T, Yu KJ, Ko J-Y, Lin C-Y, Tsou Y-A, Leu Y-S, Liao L-J, Chang Y-L, et al.]{.authors}
+[Hsu W-L, Chien Y-C, Huang Y-T, Yu KJ, Ko J-Y, Lin C-Y, Tsou Y-A, Leu Y-S, Liao L-J, Chang Y-L, **Su J-Y**, Liu Z, et al., for the GEV-NPC Study Group]{.authors}
 
 [*Cancer Medicine* 9(5):1867–1876 · [doi:10.1002/cam4.2832](https://doi.org/10.1002/cam4.2832)]{.venue}
-:::
-:::
-
-## Preprints
-
-::: {.pub .preprint}
-[2026]{.year}
-
-::: {.body}
-[Structural and functional principles of Hcp-mediated antibacterial toxin delivery by the type VI secretion system]{.ptitle} [Preprint]{.tag .grey}
-
-[Chen P-Y, Chen Y-C, Wang C-H, …, **Su J-Y**, …, Ting S-Y]{.authors}
-
-[*bioRxiv* · [doi:10.64898/2026.06.15.732508](https://doi.org/10.64898/2026.06.15.732508)]{.venue}
-:::
-:::
-
-::: {.pub .preprint}
-[2024]{.year}
-
-::: {.body}
-[Massively parallel polyribosome profiling reveals translation defects of human disease-relevant UTR mutations]{.ptitle} [First author]{.tag .coral} [Reviewed preprint]{.tag .grey}
-
-[**Su J-Y**, Li W-P, Kim M, Chang Y-C, Chiang H-L, Wang Y-L, Huang A-C, Hsieh Y-T, Chiang Y-H, Ko Y-L, Chiang B-J, Yang C-H, Huang Y-T, Lin C-L]{.authors}
-
-[*eLife* Reviewed Preprint · [RP98814](https://elifesciences.org/reviewed-preprints/98814v3) · *bioRxiv* [doi:10.1101/2024.04.11.589132](https://doi.org/10.1101/2024.04.11.589132)]{.venue}
-:::
-:::
-
-::: {.pub .preprint}
-[2024]{.year}
-
-::: {.body}
-[Deleterious variants contribute minimal excess risk in large-scale testing]{.ptitle} [Co-first author]{.tag .coral} [Preprint]{.tag .grey}
-
-[Huang Y-T\*, Lai E-Y\*, **Su J-Y**\*, Lu H-J\*, Chen Y-L\*, et al.]{.authors}
-
-[*medRxiv* · [doi:10.1101/2024.10.21.24315653](https://doi.org/10.1101/2024.10.21.24315653)]{.venue}
 :::
 :::
 
