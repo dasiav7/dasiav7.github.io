@@ -202,7 +202,7 @@
 ::: {.body}
 [Genetically predicted hepatic steatosis increases hepatocellular carcinoma risk in patients with chronic hepatitis B: a Mendelian randomization study stratified by diabetes mellitus]{.ptitle} [Poster]{.tag .grey}
 
-[**Su J-Y** et al.]{.authors}
+[**Su J-Y**, Lin C-L, Wu J-L, Tseng C-H, Nguyen MH, Huang Y-T, Hsu Y-C]{.authors}
 
 [AASLD The Liver Meeting 2026, Denver, USA, November 2026 · Poster 4612]{.venue}
 :::
@@ -217,6 +217,18 @@
 [**Su J-Y**, Lai E-Y, Lin C-L, Huang Y-T]{.authors}
 
 [2026 ISI-ISM-ISSAS Joint Conference, Taipei, Taiwan, February 2026 · Poster Competition Award]{.venue}
+:::
+:::
+
+::: {.pub}
+[2026]{.year}
+
+::: {.body}
+[Multiplexed assays of human disease-relevant mutations reveal UTR dinucleotide composition as a major determinant of RNA stability]{.ptitle} [Talk]{.tag .grey} [Award]{.tag .coral}
+
+[**Su J-Y**]{.authors}
+
+[The 31st Symposium on Recent Advances in Cellular and Molecular Biology, Taiwan, January 2026 · First Prize, Hsu Chien-Tien Outstanding Paper Award]{.venue}
 :::
 :::
 
