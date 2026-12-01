@@ -21,6 +21,7 @@ body-classes: home
 [Email](mailto:jysu@as.edu.tw)
 [GitHub](https://github.com/dasiav7)
 [ORCID](https://orcid.org/0000-0001-5934-5458)
+[Digital card](card.qmd)
 :::
 :::
 :::

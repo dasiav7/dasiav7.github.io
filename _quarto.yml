@@ -1,5 +1,8 @@
 project:
   type: website
+  resources:
+    - jia-ying-su.vcf
+    - card-qr.svg
 
 website:
   title: "Jia-Ying Su"

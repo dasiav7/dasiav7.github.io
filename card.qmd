@@ -1,0 +1,35 @@
+---
+pagetitle: "Jia-Ying Su 蘇家瑩 | Digital card"
+page-layout: article
+body-classes: home card-page
+---
+
+::: {.vcard}
+<img class="avatar" src="https://github.com/dasiav7.png?size=400" alt="Jia-Ying Su">
+
+[Jia-Ying Su]{.vname}
+
+[蘇家瑩]{.vzh}
+
+[Postdoctoral Scholar]{.vrole}
+
+[Institute of Statistical Science and Institute of Molecular Biology, Academia Sinica, Taipei]{.vorg}
+
+[Statistical genetics and RNA biology]{.vfield}
+
+::: {.vlinks}
+<a class="solid" href="jia-ying-su.vcf" download>Save to contacts</a>
+[Email jysu@as.edu.tw](mailto:jysu@as.edu.tw)
+[Website](index.qmd)
+[Publications](publications.qmd)
+[Google Scholar](https://scholar.google.com/citations?user=TPh17sEAAAAJ)
+[GitHub](https://github.com/dasiav7)
+[ORCID](https://orcid.org/0000-0001-5934-5458)
+:::
+
+::: {.vqr}
+![QR code for this card](card-qr.svg)
+
+Scan to open this card
+:::
+:::
