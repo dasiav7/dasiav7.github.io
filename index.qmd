@@ -92,7 +92,7 @@ Survival and mediation analysis, and Mendelian randomization in biobank cohorts.
 
 [Taiwan International Graduate Program (TIGP) in Bioinformatics, a joint PhD program of Academia Sinica and National Yang Ming Chiao Tung University. Research at Academia Sinica, degree conferred by the Institute of Biomedical Informatics, National Yang Ming Chiao Tung University]{.where}
 
-[Dissertation: *Functional Annotation of Genetic Variants in Non-Coding Regions and Pathogenic Contexts* (非編碼區域和致病相關之基因變異功能註釋). Advisors: Dr. Chien-Ling Lin and Dr. Yen-Tsung Huang.]{.note}
+[Dissertation: *Functional Annotation of Genetic Variants in Non-Coding Regions and Pathogenic Contexts* (非編碼區域和致病相關之基因變異功能註釋). Supervisors: Dr. Chien-Ling Lin and Dr. Yen-Tsung Huang.]{.note}
 :::
 
 ::: {.tl-item}
