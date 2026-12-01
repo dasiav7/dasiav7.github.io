@@ -1,0 +1,13 @@
+---
+title: "Publications"
+---
+
+**Su J-Y**, Wang Y-L, Hsieh Y-T, Chang Y-C, Yang C-H, Kang Y, Huang Y-T, Lin C-L. (2025). Multiplexed assays of human disease-relevant mutations reveal UTR dinucleotide composition as a major determinant of RNA stability. *eLife* 13:RP97682. [doi:10.7554/eLife.97682](https://doi.org/10.7554/eLife.97682)
+
+<!-- Add more papers here: copy the block above and edit it -->
+
+## Selected presentations
+
+- *Investigating the Pleiotropic Effects of Splice-Affecting Variants on Cancer and Metabolic Diseases.* Poster, 2026 ISI-ISM-ISSAS Joint Conference, Taipei.
+- Poster presentation, 2025 Taiwan RNA Symposium.
+- Research presentation, RNA 2025, the 30th Annual Meeting of the RNA Society, San Diego.

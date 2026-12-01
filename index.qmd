@@ -1,0 +1,44 @@
+---
+title: "Jia-Ying Su 蘇家瑩"
+subtitle: "Postdoctoral Researcher, Academia Sinica"
+# To add a photo: upload profile.jpg to this folder, then remove the "#" on the next line
+# image: profile.jpg
+about:
+  template: trestles
+  image-shape: round
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:jysu@as.edu.tw
+    - icon: github
+      text: GitHub
+      href: https://github.com/dasiav7
+    - icon: journal-text
+      text: eLife paper
+      href: https://doi.org/10.7554/eLife.97682
+---
+
+## About
+
+I'm Jia-Ying Su, a postdoctoral researcher at Academia Sinica in Taipei, Taiwan, working jointly in the Institute of Statistical Science and the Institute of Molecular Biology with Dr. Yen-Tsung Huang and Dr. Chien-Ling Lin.
+
+I study how genetic variants that act on RNA shape human disease. My work connects high-throughput functional assays with statistical genetics in large biobanks, mainly the Taiwan Precision Medicine Initiative (TPMI) and UK Biobank.
+
+## Interests
+
+- Splice-affecting variants and their pleiotropic effects on disease
+- UTR variants and RNA stability
+- Survival and mediation analysis in genetic epidemiology
+- Mendelian randomization
+- Proteomics
+
+## Education
+
+**PhD, Biomedical Informatics** · 2025
+National Yang Ming Chiao Tung University, joint program with Academia Sinica
+
+**MS, Epidemiology and Preventive Medicine** · 2018
+National Taiwan University
+
+**BS, Public Health** · 2015
+China Medical University

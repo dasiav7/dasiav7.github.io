@@ -1,0 +1,19 @@
+---
+title: "Research"
+---
+
+## Splice-affecting variants and disease
+
+I investigate how splice-affecting variants (SAVs) contribute to cancer and metabolic diseases, using biobank-scale genotype data together with splicing prediction, survival models and mediation analysis. As part of this work we developed **SpliceAPP**, a tool for predicting the splicing effects of variants in splice regions and branch sites.
+
+## UTR variants and RNA stability
+
+My doctoral work used a massively parallel reporter assay on thousands of disease-relevant UTR variants, combined with LASSO regression, to identify the sequence features that control RNA stability. The study showed that UTR dinucleotide composition is a major determinant of RNA stability ([eLife 2025](https://doi.org/10.7554/eLife.97682)).
+
+## Statistical genetics in biobanks
+
+I apply and develop statistical approaches for large cohorts, including survival and semicompeting risks mediation analysis, inverse probability weighting, penalized regression GWAS and Mendelian randomization, with applications in TPMI and UK Biobank.
+
+## Liver disease genetics
+
+In collaboration with hepatologists, I use Mendelian randomization in TPMI to study hepatic steatosis and hepatocellular carcinoma risk in chronic hepatitis B.

@@ -1,0 +1,37 @@
+---
+title: "Curriculum Vitae"
+---
+
+## Position
+
+**Postdoctoral Researcher** · 2025 to present
+Institute of Statistical Science and Institute of Molecular Biology, Academia Sinica, Taipei, Taiwan
+Advisors: Dr. Yen-Tsung Huang and Dr. Chien-Ling Lin
+
+## Education
+
+| | | |
+|---|---|---|
+| **PhD** | Biomedical Informatics, National Yang Ming Chiao Tung University (joint with Academia Sinica) | 2025 |
+| **MS** | Epidemiology and Preventive Medicine, National Taiwan University | 2018 |
+| **BS** | Public Health, China Medical University | 2015 |
+
+## Honors and awards
+
+| | |
+|---|---|
+| 2026 | Poster Competition Award, ISI-ISM-ISSAS Joint Conference, Taipei |
+| 2026 | Postdoctoral Scholar Fellowship, Academia Sinica |
+| 2026 | First Prize, Hsu Chien-Tien Outstanding Paper Award, 31st Symposium on Recent Advances in Cellular and Molecular Biology |
+| 2025 | Merit Award for Outstanding Poster Presentation, Taiwan RNA Symposium |
+| 2025 | RNA Society Research Presentation Fellowship, RNA 2025, San Diego |
+| 2023 | Research Performance Fellowship, Academia Sinica |
+| 2019 | Poster Competition Award, ISI-ISM-ISSAS Joint Conference, Taipei |
+
+## Skills
+
+R, Shiny, Quarto, PLINK, bcftools, survival and mediation modeling, GWAS, Mendelian randomization, MPRA and proteomics data analysis
+
+## Contact
+
+[jysu@as.edu.tw](mailto:jysu@as.edu.tw)
