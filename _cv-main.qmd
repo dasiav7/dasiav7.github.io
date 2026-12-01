@@ -31,7 +31,7 @@
 
 [Lecturer, Biostatistics]{.what}
 
-[EA Core course, Taiwan International Graduate Program in Molecular and Cell Biology (TIGP-MCB), Academia Sinica, Taipei]{.where}
+[Core Approaches for Current Molecular Biology Research (EA Core), a joint course of the Taiwan International Graduate Program (TIGP-MCB, TIGP-MBAS and TIGP-MM), Academia Sinica, Taipei]{.where}
 :::
 
 :::

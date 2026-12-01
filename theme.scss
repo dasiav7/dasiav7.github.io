@@ -321,3 +321,24 @@ body:not(.cv-pdf) .skill-list {
   .hero .name-sub { display: block; margin-top: .4rem; }
   .hero .name-sub .zh { display: inline; margin: 0; }
 }
+
+/* Closing contact block on the home page */
+.touch {
+  margin: 3.5rem 0 1rem; padding: 2.2rem 2.4rem; border-radius: 24px; color: #fff; text-align: center;
+  background: radial-gradient(circle at 88% 12%, rgba(231, 111, 81, .5), transparent 45%),
+              radial-gradient(circle at 8% 95%, rgba(45, 212, 191, .4), transparent 50%),
+              linear-gradient(135deg, #14213d 0%, #0f4c5c 100%);
+  box-shadow: 0 24px 60px -28px rgba(20, 33, 61, .55);
+  h2 { color: #fff; margin: 0 0 .6rem; padding: 0; border: 0; }
+  h2::after { display: none; }
+  p { margin: 0 auto 1.3rem; max-width: 34rem; color: #e6edf5; }
+}
+.touch .touch-actions p { margin: 0 auto; max-width: none; }
+.touch-actions a {
+  display: inline-block; margin: .3rem .35rem; padding: .7rem 1.6rem; border-radius: 999px; font-weight: 600;
+  color: #fff; border: 1.5px solid rgba(255, 255, 255, .5); transition: background .15s ease, color .15s ease;
+  &:hover { background: #fff; color: #14213d; }
+  &.solid { background: #e76f51; border-color: #e76f51; }
+  &.solid:hover { background: #fff; border-color: #fff; color: #14213d; }
+}
+@media (max-width: 640px) { .touch { padding: 1.8rem 1.3rem; } .touch-actions a { display: block; margin: .6rem 0; } }

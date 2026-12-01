@@ -27,7 +27,7 @@ body-classes: home
 
 ## About me
 
-Hi, I'm Joy. My full name is Jia-Ying Su, and I'm a postdoctoral researcher at Academia Sinica in Taipei, Taiwan, working jointly in the Institute of Statistical Science and the Institute of Molecular Biology with Dr. Yen-Tsung Huang and Dr. Chien-Ling Lin.
+Hi, I'm Joy, a postdoctoral researcher at Academia Sinica in Taipei, Taiwan, working jointly in the Institute of Statistical Science and the Institute of Molecular Biology with Dr. Yen-Tsung Huang and Dr. Chien-Ling Lin.
 
 My work connects massively parallel functional assays with statistical genetics in large biobanks, mainly the Taiwan Precision Medicine Initiative (TPMI), Taiwan Biobank (TWB) and UK Biobank, to find out which noncoding variants matter for disease and why.
 
@@ -125,3 +125,15 @@ Survival and mediation analysis, and Mendelian randomization in biobank cohorts.
 :::
 
 :::
+
+::: {.touch}
+## Get in touch
+
+I'm always glad to talk about RNA variants, statistical genetics and possible collaborations.
+
+::: {.touch-actions}
+[Email me](mailto:jysu@stat.sinica.edu.tw){.solid}
+[Open my digital card](card.qmd)
+:::
+:::
+

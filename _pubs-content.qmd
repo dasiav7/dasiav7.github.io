@@ -245,6 +245,54 @@
 :::
 
 ::: {.pub}
+[2022]{.year}
+
+::: {.body}
+[Mechanism and modeling of human disease-associated intronic variants that perturb RNA splicing]{.ptitle} [Poster]{.tag .grey}
+
+[Chiang H-L, Chen Y-T, **Su J-Y**, Lin H-N, Yu C-H, Hung Y-J, Wang Y-L, Huang Y-T, Lin C-L]{.authors}
+
+[The 36th Joint Annual Conference of Biomedical Science, Taipei, Taiwan, 2022]{.venue}
+:::
+:::
+
+::: {.pub}
+[2022]{.year}
+
+::: {.body}
+[Mechanism and modeling of human disease-associated intronic variants that perturb RNA splicing]{.ptitle} [Talk]{.tag .grey}
+
+[Chiang H-L, Chen Y-T, **Su J-Y**, Lin H-N, Yu C-H, Hung Y-J, Wang Y-L, Huang Y-T, Lin C-L]{.authors}
+
+[The 31st South Taiwan Statistics Conference, Taichung, Taiwan, 2022]{.venue}
+:::
+:::
+
+::: {.pub}
+[2021]{.year}
+
+::: {.body}
+[Transcriptome-based score predicts hepatitis B virus DNA decrease by tenofovir]{.ptitle} [Talk]{.tag .grey}
+
+[**Su J-Y**, Hsu Y-C, Huang Y-T]{.authors}
+
+[The 30th South Taiwan Statistics Conference, Kaohsiung, Taiwan, 2021]{.venue}
+:::
+:::
+
+::: {.pub}
+[2020]{.year}
+
+::: {.body}
+[Identification of susceptibility loci of hepatitis B and C virus infection using genome-wide pleiotropy analysis]{.ptitle} [Talk]{.tag .grey}
+
+[**Su J-Y**, Huang C-Y, Huang Y-T]{.authors}
+
+[The 29th South Taiwan Statistics Conference, Chiayi, Taiwan, 2020]{.venue}
+:::
+:::
+
+::: {.pub}
 [2019]{.year}
 
 ::: {.body}
@@ -268,3 +316,14 @@
 :::
 :::
 
+::: {.pub}
+[2019]{.year}
+
+::: {.body}
+[HDMV: visualization for high-dimensional mediation effects]{.ptitle} [Talk]{.tag .grey}
+
+[**Su J-Y**, Lai E-Y, Chen C-H, Huang Y-T]{.authors}
+
+[The 28th South Taiwan Statistics Conference, Taichung, Taiwan, 2019]{.venue}
+:::
+:::
