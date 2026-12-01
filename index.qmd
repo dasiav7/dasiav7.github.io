@@ -29,7 +29,7 @@ body-classes: home
 
 I'm Jia-Ying Su, a postdoctoral researcher at Academia Sinica in Taipei, Taiwan, working jointly in the Institute of Statistical Science and the Institute of Molecular Biology with Dr. Yen-Tsung Huang and Dr. Chien-Ling Lin.
 
-My work connects massively parallel functional assays with statistical genetics in large biobanks, mainly the Taiwan Precision Medicine Initiative (TPMI) and UK Biobank, to find out which noncoding variants matter for disease and why.
+My work connects massively parallel functional assays with statistical genetics in large biobanks, mainly the Taiwan Precision Medicine Initiative (TPMI), Taiwan Biobank (TWB) and UK Biobank, to find out which noncoding variants matter for disease and why.
 
 ## What I work on
 

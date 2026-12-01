@@ -88,7 +88,7 @@ title: "Publications"
 ::: {.body}
 [Structural and functional principles of Hcp-mediated antibacterial toxin delivery by the type VI secretion system]{.ptitle} [Preprint]{.tag .grey}
 
-[Chen P-Y, Chen Y-C, Wang C-H, …, **Su J-Y**, …, Ting S-Y]{.authors}
+[Chen P-Y, Chen Y-C, Wang C-H, **Su J-Y**, Lin C-L, Ting S-Y]{.authors}
 
 [*bioRxiv* · [doi:10.64898/2026.06.15.732508](https://doi.org/10.64898/2026.06.15.732508)]{.venue}
 :::
@@ -100,7 +100,7 @@ title: "Publications"
 ::: {.body}
 [Cell cycle-specific regulation of centrosome clustering dynamics in cancer cells by the multifunctional kinesin HSET]{.ptitle}
 
-[Chen P-P, Saju A, Wu C-C, …, **Su J-Y**, …, Hsia K-C]{.authors}
+[Chen P-P, Saju A, Wu C-C, Weng T-H, Tsai S-Y, Huang T-L, **Su J-Y**, Lin C-L, Lin Y-C, Ting S-Y, Chen S-H, Hsia K-C]{.authors}
 
 [*Advanced Science* · [doi:10.1002/advs.74651](https://doi.org/10.1002/advs.74651)]{.venue}
 :::
@@ -112,7 +112,7 @@ title: "Publications"
 ::: {.body}
 [Single-cell signaling network profiling during redox stress reveals dynamic redox regulation in immune cells]{.ptitle}
 
-[Wang Y-C, Wu P-H, Ting W-C, …, **Su J-Y**, …, Chen S-Y]{.authors}
+[Wang Y-C, Wu P-H, Ting W-C, Wang Y-F, Yang M-H, Su T-H, **Su J-Y**, Sun H-I, Huang W-M, Tsai P-L, et al.]{.authors}
 
 [*Nature Communications* 16 · [doi:10.1038/s41467-025-60727-z](https://doi.org/10.1038/s41467-025-60727-z)]{.venue}
 :::

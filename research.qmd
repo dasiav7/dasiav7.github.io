@@ -21,7 +21,7 @@ My doctoral work used massively parallel reporter assays on thousands of disease
 [📈]{.emoji}
 
 ### Statistical genetics in biobanks
-I apply and develop methods for large cohorts such as TPMI and UK Biobank: survival and semicompeting risks mediation analysis, inverse probability weighting, penalized regression GWAS and penetrance estimation of deleterious variants.
+With Dr. Yen-Tsung Huang's group I analyze biobank-scale cohorts, including the Taiwan Precision Medicine Initiative (TPMI), Taiwan Biobank (TWB) and UK Biobank, using survival and semicompeting risks mediation analysis, inverse probability weighting, penalized regression GWAS and penetrance estimation of deleterious variants.
 :::
 
 ::: {.card-x}
