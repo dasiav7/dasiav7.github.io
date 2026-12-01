@@ -11,7 +11,7 @@ I investigate how splice-affecting variants contribute to cancer and metabolic d
 :::
 
 ::: {.card-x}
-`<svg class="ico" viewBox="0 0 48 48" fill="none" stroke="#14213d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 22a9 9 0 1 1 10 0"/><path d="M19 22v13c0 5-5 7-12 8M29 22v13c0 5 5 7 12 8"/><path d="M19 26h10M19 31h10M19 36h10" stroke-width="2"/><circle cx="24" cy="5.500" r="4.200" fill="#e76f51" stroke="#fff" stroke-width="1.800"/></svg>`{=html}
+`<svg class="ico" viewBox="0 0 48 48" fill="none" aria-hidden="true"><rect x="3" y="20" width="13" height="8" rx="2.5" fill="#e76f51"/><rect x="16" y="13" width="16" height="22" rx="4" fill="#14213d"/><rect x="32" y="20" width="13" height="8" rx="2.5" fill="#e76f51"/></svg>`{=html}
 
 ### UTR variants, RNA stability and translation
 My doctoral work used massively parallel reporter assays on thousands of disease-relevant UTR variants, together with LASSO regression, to find the sequence features that control RNA stability. UTR dinucleotide composition turned out to be a major determinant ([eLife 2025](https://doi.org/10.7554/eLife.97682)). In a companion study we applied massively parallel polyribosome profiling to the same kind of variants and showed that many disease-relevant UTR mutations also disrupt translation ([eLife reviewed preprint](https://elifesciences.org/reviewed-preprints/98814v3)).
