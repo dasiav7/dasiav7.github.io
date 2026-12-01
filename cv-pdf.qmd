@@ -16,12 +16,14 @@ search: false
 </header>
 ```
 
-{{< include _cv-content.qmd >}}
+{{< include _cv-main.qmd >}}
 
 # Publications {.cv-part}
 
 [\* indicates equal contribution.]{.cv-footnote}
 
 {{< include _pubs-content.qmd >}}
+
+{{< include _cv-skills.qmd >}}
 
 [Curriculum vitae of Jia-Ying Su. Last updated [auto]{.last-updated}.]{.cv-stamp}

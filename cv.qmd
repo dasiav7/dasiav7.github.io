@@ -7,7 +7,9 @@ title: "Curriculum Vitae"
 [Last updated [auto]{.last-updated}]{.cv-updated}
 :::
 
-{{< include _cv-content.qmd >}}
+{{< include _cv-main.qmd >}}
+
+{{< include _cv-skills.qmd >}}
 
 ## Contact
 

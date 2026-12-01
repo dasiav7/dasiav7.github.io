@@ -186,9 +186,77 @@
 
 <!-- To add a paper: copy one ::: {.pub} block above and edit the text -->
 
-## Selected presentations
+## Presentations
 
-- *Investigating the Pleiotropic Effects of Splice-Affecting Variants on Cancer and Metabolic Diseases.* Poster, 2026 ISI-ISM-ISSAS Joint Conference, Taipei.
-- Poster presentation, AASLD The Liver Meeting 2026, Denver.
-- Poster presentation, 2025 Taiwan RNA Symposium.
-- Research presentation, RNA 2025, the 30th Annual Meeting of the RNA Society, San Diego.
+::: {.pub}
+[2026]{.year}
+
+::: {.body}
+[Hepatic steatosis and hepatocellular carcinoma risk in chronic hepatitis B: a Mendelian randomization study in TPMI]{.ptitle} [Poster]{.tag .grey}
+
+[**Su J-Y** et al.]{.authors}
+
+[AASLD The Liver Meeting 2026, Denver, USA, November 2026 · Poster 4612]{.venue}
+:::
+:::
+
+::: {.pub}
+[2026]{.year}
+
+::: {.body}
+[Investigating the pleiotropic effects of splice-affecting variants on cancer and metabolic diseases]{.ptitle} [Poster]{.tag .grey} [Award]{.tag .coral}
+
+[**Su J-Y**, Lai E-Y, Lin C-L, Huang Y-T]{.authors}
+
+[2026 ISI-ISM-ISSAS Joint Conference, Taipei, Taiwan, February 2026 · Poster Competition Award]{.venue}
+:::
+:::
+
+::: {.pub}
+[2025]{.year}
+
+::: {.body}
+[Massively parallel polyribosome profiling reveals translation defects of human disease-relevant UTR mutations]{.ptitle} [Poster]{.tag .grey} [Award]{.tag .coral}
+
+[**Su J-Y**]{.authors}
+
+[2025 Taiwan RNA Symposium, Taipei, Taiwan, October 2025 · Merit Award for Outstanding Poster Presentation]{.venue}
+:::
+:::
+
+::: {.pub}
+[2025]{.year}
+
+::: {.body}
+[Massively parallel polyribosome profiling reveals translation defects of human disease-relevant UTR mutations]{.ptitle} [Poster]{.tag .grey} [Fellowship]{.tag .coral}
+
+[**Su J-Y**]{.authors}
+
+[RNA 2025, the 30th Annual Meeting of the RNA Society, San Diego, USA, May 2025 · RNA Society Research Presentation Fellowship]{.venue}
+:::
+:::
+
+::: {.pub}
+[2019]{.year}
+
+::: {.body}
+[Visualization for high-dimensional mediation effects (HDMV) with application to (epi)genome-wide mediation analysis]{.ptitle} [Poster]{.tag .grey}
+
+[**Su J-Y**, Lai E-Y, Chen C-H, Huang Y-T]{.authors}
+
+[Joint GIW/ABACBS-2019 Bioinformatics Conference, Sydney, Australia, December 2019]{.venue}
+:::
+:::
+
+::: {.pub}
+[2019]{.year}
+
+::: {.body}
+[HDMV: visualization for high-dimensional mediation effects]{.ptitle} [Oral and poster]{.tag .grey} [Award]{.tag .coral}
+
+[**Su J-Y**, Lai E-Y, Chen C-H, Huang Y-T]{.authors}
+
+[ISI-ISM-ISSAS Joint Conference, Taipei, Taiwan, 2019 · Poster Competition Award]{.venue}
+:::
+:::
+
