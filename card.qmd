@@ -1,35 +1,77 @@
 ---
-pagetitle: "Jia-Ying Su 蘇家瑩 | Digital card"
+pagetitle: "Jia-Ying Su 蘇家瑩 | Digital business card"
+description: "Postdoctoral Scholar at Academia Sinica. Statistical genetics and RNA biology."
 page-layout: article
+image: og-card.png
 body-classes: home card-page
 ---
 
-::: {.vcard}
-<img class="avatar" src="https://github.com/dasiav7.png?size=400" alt="Jia-Ying Su">
+```{=html}
+<div class="bc-wrap">
+  <!-- The card itself: tap to flip between the front and the QR side -->
+  <button class="bc" id="bc" type="button" aria-label="Business card of Jia-Ying Su. Tap to flip and show the QR code">
+    <span class="bc-inner">
+      <span class="bc-face bc-front">
+        <img class="bc-photo" src="https://github.com/dasiav7.png?size=300" alt="">
+        <span class="bc-id">
+          <span class="bc-name">Jia-Ying Su</span>
+          <span class="bc-zh">蘇家瑩</span>
+          <span class="bc-role">Postdoctoral Scholar</span>
+        </span>
+        <span class="bc-foot">
+          <span class="bc-org">Institute of Statistical Science<br>Institute of Molecular Biology<br>Academia Sinica, Taipei</span>
+          <span class="bc-contact">jysu@as.edu.tw<br>dasiav7.github.io</span>
+        </span>
+      </span>
+      <span class="bc-face bc-back">
+        <img class="bc-qr" src="card-qr.svg" alt="QR code that opens this card">
+        <span class="bc-backtext"><strong>Jia-Ying Su 蘇家瑩</strong><br>Scan to open my card<br>and save my contact</span>
+      </span>
+    </span>
+  </button>
+  <p class="bc-hint">Tap the card to flip it</p>
 
-[Jia-Ying Su]{.vname}
+  <div class="bc-actions">
+    <button class="bc-btn solid" id="bc-share" type="button">Share this card</button>
+    <button class="bc-btn solid alt" id="bc-send" type="button">Send my contact</button>
+    <a class="bc-btn" href="jia-ying-su.vcf" download>Save to contacts</a>
+    <a class="bc-btn" href="mailto:jysu@as.edu.tw">Email</a>
+    <a class="bc-btn" href="index.html">Website</a>
+    <a class="bc-btn" href="publications.html">Publications</a>
+    <a class="bc-btn" href="https://scholar.google.com/citations?user=TPh17sEAAAAJ">Google Scholar</a>
+    <a class="bc-btn" href="https://github.com/dasiav7">GitHub</a>
+  </div>
+  <p class="bc-status" id="bc-status" role="status"></p>
+</div>
 
-[蘇家瑩]{.vzh}
+<script>
+// Flip the card
+const card = document.getElementById("bc");
+card.addEventListener("click", () => card.classList.toggle("flipped"));
 
-[Postdoctoral Scholar]{.vrole}
+const CARD_URL = "https://dasiav7.github.io/card.html";
+const say = (t) => { document.getElementById("bc-status").textContent = t; };
+const copyLink = async (msg) => {
+  try { await navigator.clipboard.writeText(CARD_URL); say(msg); }
+  catch (e) { say("Copy this link: " + CARD_URL); }
+};
 
-[Institute of Statistical Science and Institute of Molecular Biology, Academia Sinica, Taipei]{.vorg}
+// Share the link through the phone share sheet (AirDrop, Messages, LINE, Mail)
+document.getElementById("bc-share").addEventListener("click", async () => {
+  if (navigator.share) {
+    try { await navigator.share({ title: "Jia-Ying Su 蘇家瑩", text: "Jia-Ying Su, Postdoctoral Scholar at Academia Sinica", url: CARD_URL }); }
+    catch (e) { /* share sheet closed */ }
+  } else { copyLink("Link copied. Paste it anywhere to share."); }
+});
 
-[Statistical genetics and RNA biology]{.vfield}
-
-::: {.vlinks}
-<a class="solid" href="jia-ying-su.vcf" download>Save to contacts</a>
-[Email jysu@as.edu.tw](mailto:jysu@as.edu.tw)
-[Website](index.qmd)
-[Publications](publications.qmd)
-[Google Scholar](https://scholar.google.com/citations?user=TPh17sEAAAAJ)
-[GitHub](https://github.com/dasiav7)
-[ORCID](https://orcid.org/0000-0001-5934-5458)
-:::
-
-::: {.vqr}
-![QR code for this card](card-qr.svg)
-
-Scan to open this card
-:::
-:::
+// Send the contact file itself, so the receiver can add it to Contacts in one tap
+document.getElementById("bc-send").addEventListener("click", async () => {
+  try {
+    const blob = await (await fetch("jia-ying-su.vcf")).blob();
+    const file = new File([blob], "Jia-Ying Su.vcf", { type: "text/vcard" });
+    if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file] }); return; }
+  } catch (e) { if (e && e.name === "AbortError") return; }
+  window.location.href = "jia-ying-su.vcf";
+});
+</script>
+```

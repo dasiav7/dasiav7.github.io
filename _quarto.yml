@@ -3,9 +3,16 @@ project:
   resources:
     - jia-ying-su.vcf
     - card-qr.svg
+    - icon.png
+    - og-card.png
 
 website:
   title: "Jia-Ying Su"
+  site-url: https://dasiav7.github.io
+  favicon: icon.png
+  image: og-card.png
+  open-graph: true
+  twitter-card: true
   description: "Postdoctoral researcher in statistical genetics and RNA biology at Academia Sinica"
   navbar:
     right:
@@ -29,3 +36,9 @@ format:
     toc: false
     smooth-scroll: true
     link-external-newwindow: true
+    include-in-header:
+      text: |
+        <link rel="apple-touch-icon" href="/icon.png">
+        <meta name="theme-color" content="#14213d">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-title" content="Jia-Ying Su">
