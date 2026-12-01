@@ -104,9 +104,10 @@ main h2 {
 .tl-item {
   position: relative; margin-bottom: 1.3rem;
   &::before { content: ""; position: absolute; left: calc(-1.5rem - 8.5px); top: .45rem; width: 14px; height: 14px; border-radius: 50%; background: $coral; border: 3px solid $paper; }
-  .when { display: block; font-size: .8rem; font-weight: 600; letter-spacing: .08em; color: $teal; text-transform: uppercase; }
+  .when { display: block; font-size: .8rem; font-weight: 600; letter-spacing: .04em; color: $teal; }
   .what { display: block; font-weight: 600; color: $ink; }
   .where { display: block; font-size: .93rem; color: #55607a; }
+  .note { display: block; font-size: .93rem; color: #2b3345; margin-top: .3rem; max-width: 40rem; }
   p { margin: 0; }
 }
 

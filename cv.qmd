@@ -2,31 +2,46 @@
 title: "Curriculum Vitae"
 ---
 
-## Position
+## Experience
 
 ::: {.timeline}
 ::: {.tl-item}
-[Present]{.when}
+[2025 to present]{.when}
 
-[Postdoctoral Researcher]{.what}
+[Postdoctoral Scholar]{.what}
 
-[Institute of Statistical Science and Institute of Molecular Biology, Academia Sinica, Taipei. Advisors: Dr. Yen-Tsung Huang and Dr. Chien-Ling Lin]{.where}
+[Institute of Statistical Science and Institute of Molecular Biology, Academia Sinica, Taipei]{.where}
+
+[Statistical genetics in TPMI, Taiwan Biobank and UK Biobank with Dr. Yen-Tsung Huang, and functional genomics of RNA variants with Dr. Chien-Ling Lin.]{.note}
 :::
+
+::: {.tl-item}
+[2018 to 2020]{.when}
+
+[Research Assistant]{.what}
+
+[Institute of Statistical Science, Academia Sinica, Taipei]{.where}
+
+[High-dimensional mediation analysis and its visualization, and genome-wide analysis of hepatitis B and C virus infection.]{.note}
+:::
+
 :::
 
 ## Education
 
 ::: {.timeline}
 ::: {.tl-item}
-[2025]{.when}
+[Graduated Feb 2025]{.when}
 
 [PhD, Biomedical Informatics]{.what}
 
-[National Yang Ming Chiao Tung University, joint program with Academia Sinica]{.where}
+[National Yang Ming Chiao Tung University, joint program with Academia Sinica (Taiwan International Graduate Program, Bioinformatics)]{.where}
+
+[Dissertation on how UTR mutations change RNA stability and translation, using massively parallel reporter assays and LASSO modeling. Advisors: Dr. Chien-Ling Lin and Dr. Yen-Tsung Huang.]{.note}
 :::
 
 ::: {.tl-item}
-[2018]{.when}
+[Graduated Jan 2018]{.when}
 
 [MS, Epidemiology and Preventive Medicine]{.what}
 
@@ -34,12 +49,13 @@ title: "Curriculum Vitae"
 :::
 
 ::: {.tl-item}
-[2015]{.when}
+[Graduated Jun 2015]{.when}
 
 [BS, Public Health]{.what}
 
 [China Medical University]{.where}
 :::
+
 :::
 
 ## Honors and awards
