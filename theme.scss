@@ -180,3 +180,9 @@ main h2 {
 }
 
 .navbar-brand img, .navbar-logo { width: 34px; height: 34px; max-height: 34px; border-radius: 8px; margin-right: .5rem; }
+
+/* Photo pair on the home page */
+.moments { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.2rem; margin: 1.4rem 0; }
+.moments figure { margin: 0; }
+.moments img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 18px; box-shadow: 0 16px 36px -20px rgba(20, 33, 61, .55); }
+.moments figcaption { font-size: .9rem; color: #5c677d; margin-top: .6rem; line-height: 1.45; }

@@ -56,6 +56,20 @@ Survival and mediation analysis, and Mendelian randomization in biobank cohorts.
 :::
 :::
 
+## At meetings
+
+::: {.moments}
+<figure>
+<img src="photos/talk-2026.jpg" alt="Jia-Ying Su speaking at a podium with a microphone" style="object-position: 62% 25%">
+<figcaption>Giving a talk at the 31st Symposium on Recent Advances in Cellular and Molecular Biology, 2026</figcaption>
+</figure>
+
+<figure>
+<img src="photos/aasld-2026.jpg" alt="Jia-Ying Su standing by the AASLD sign at The Liver Meeting" style="object-position: 48% 60%">
+<figcaption>Presenting a poster at AASLD The Liver Meeting 2026, Denver</figcaption>
+</figure>
+:::
+
 ## Experience
 
 ::: {.timeline}
