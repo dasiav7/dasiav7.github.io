@@ -154,8 +154,9 @@ main h2 {
 .bc-name { font-family: "Fraunces", Georgia, serif; font-weight: 700; font-size: clamp(1.45rem, 7.2vw, 2.05rem); line-height: 1.05; letter-spacing: -.01em; }
 .bc-zh { font-family: "Noto Sans TC", sans-serif; font-size: clamp(.82rem, 3.6vw, 1rem); letter-spacing: .14em; opacity: .88; margin-top: .3em; }
 .bc-role { font-weight: 600; font-size: clamp(.8rem, 3.5vw, .98rem); color: #99f6e4; margin-top: .55em; }
-.bc-foot { display: flex; justify-content: space-between; align-items: flex-end; gap: .8rem; font-size: clamp(.62rem, 2.75vw, .78rem); line-height: 1.5; }
-.bc-contact { text-align: right; font-weight: 600; white-space: nowrap; }
+.bc-foot { font-size: clamp(.62rem, 2.75vw, .78rem); line-height: 1.5; }
+.bc-org { white-space: nowrap; }
+.bc-contact { display: flex; justify-content: space-between; gap: .8rem; font-weight: 600; white-space: nowrap; margin-top: .45em; padding-top: .45em; border-top: 1px solid rgba(255, 255, 255, .3); }
 .bc-back { transform: rotateY(180deg); display: flex; align-items: center; gap: 6%; padding: 7%; }
 .bc-qr { height: 82%; aspect-ratio: 1; background: #fff; border-radius: 14px; padding: 5px; }
 .bc-scan { font-size: clamp(.72rem, 3.1vw, .88rem); color: #99f6e4; margin-top: .9em; line-height: 1.4; }

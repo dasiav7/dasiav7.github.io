@@ -18,8 +18,7 @@ body-classes: home
 ::: {.btn-row}
 [Publications](publications.qmd){.solid}
 [Google Scholar](https://scholar.google.com/citations?user=TPh17sEAAAAJ)
-[Email](mailto:jysu@as.edu.tw)
-[GitHub](https://github.com/dasiav7)
+[Email](mailto:jysu@stat.sinica.edu.tw)
 [ORCID](https://orcid.org/0000-0001-5934-5458)
 [Digital card](card.qmd)
 :::

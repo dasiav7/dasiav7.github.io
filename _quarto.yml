@@ -31,9 +31,6 @@ website:
         href: publications.qmd
       - text: "CV"
         href: cv.qmd
-      - icon: github
-        href: https://github.com/dasiav7
-        aria-label: GitHub
   page-footer:
     center: "© 2026 Jia-Ying Su · Academia Sinica, Taipei"
 

@@ -34,8 +34,8 @@ include-in-header:
           <div class="bc-role">Postdoctoral Scholar</div>
         </div>
         <div class="bc-foot">
-          <div class="bc-org">Institute of Statistical Science<br>Institute of Molecular Biology<br>Academia Sinica, Taipei</div>
-          <div class="bc-contact">jysu@as.edu.tw<br>dasiav7.github.io</div>
+          <div class="bc-org">Institute of Statistical Science<br>Institute of Molecular Biology, Academia Sinica</div>
+          <div class="bc-contact"><span>jysu@stat.sinica.edu.tw</span><span>dasiav7.github.io</span></div>
         </div>
       </div>
       <div class="bc-face bc-back">
@@ -57,11 +57,10 @@ include-in-header:
   </div>
 
   <div class="bc-links">
-    <a href="mailto:jysu@as.edu.tw">Email</a>
+    <a href="mailto:jysu@stat.sinica.edu.tw">Email</a>
     <a href="index.html">Website</a>
     <a href="publications.html">Publications</a>
     <a href="https://scholar.google.com/citations?user=TPh17sEAAAAJ">Google Scholar</a>
-    <a href="https://github.com/dasiav7">GitHub</a>
     <a href="https://orcid.org/0000-0001-5934-5458">ORCID</a>
   </div>
 </div>

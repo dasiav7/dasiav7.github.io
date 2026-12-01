@@ -159,4 +159,4 @@ Taiwan Precision Medicine Initiative (TPMI), Taiwan Biobank (TWB), UK Biobank, l
 
 ## Contact
 
-[jysu@as.edu.tw](mailto:jysu@as.edu.tw)
+[jysu@stat.sinica.edu.tw](mailto:jysu@stat.sinica.edu.tw)
