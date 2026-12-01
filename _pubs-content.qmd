@@ -76,6 +76,10 @@
 
 ## Collaborations
 
+```{=html}
+<details class="more-pubs"><summary><span class="when-closed">Show all 9 collaborative papers</span><span class="when-open">Hide collaborative papers</span></summary>
+```
+
 ::: {.pub .preprint}
 [2026]{.year}
 
@@ -183,6 +187,10 @@
 [*Cancer Medicine* 9(5):1867–1876 · [doi:10.1002/cam4.2832](https://doi.org/10.1002/cam4.2832)]{.venue}
 :::
 :::
+
+```{=html}
+</details>
+```
 
 <!-- To add a paper: copy one ::: {.pub} block above and edit the text -->
 

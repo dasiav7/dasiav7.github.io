@@ -293,3 +293,19 @@ body:not(.cv-pdf) .skill-list {
   .nav-footer .nav-footer-left, .nav-footer .nav-footer-right { min-height: 0; padding: 0; }
   .nav-footer .nav-footer-center { min-height: 0; }
 }
+
+/* Line icons on topic cards, drawn in the same style as the logo */
+.ico { display: block; width: 52px; height: 52px; margin-bottom: .8rem; }
+
+/* Collapsible list of collaborative papers */
+.more-pubs > summary {
+  display: inline-block; list-style: none; cursor: pointer; margin: .4rem 0 .6rem; padding: .6rem 1.3rem; border-radius: 999px;
+  font-weight: 600; font-size: .95rem; color: #14213d; background: #fff; border: 1.5px solid #d5dbe1; transition: border-color .15s ease;
+  &::-webkit-details-marker { display: none; }
+  &::after { content: "+"; margin-left: .6rem; color: #e76f51; font-weight: 700; }
+  &:hover { border-color: #14213d; }
+  &:focus-visible { outline: 3px solid #e76f51; outline-offset: 2px; }
+  .when-open { display: none; }
+}
+.more-pubs[open] > summary { .when-closed { display: none; } .when-open { display: inline; } &::after { content: "\2212"; } }
+.cv-pdf .more-pubs > summary { display: none; }

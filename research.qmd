@@ -4,28 +4,28 @@ title: "Research"
 
 ::: {.cards}
 ::: {.card-x}
-[🧬]{.emoji}
+`<svg class="ico" viewBox="0 0 48 48" fill="none" stroke="#14213d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="27" width="15" height="13" rx="3.5" fill="#14213d"/><rect x="30" y="27" width="15" height="13" rx="3.5" fill="#14213d"/><path d="M18 33.5h12" stroke-width="2"/><path d="M10.5 22C14 6 34 6 37.500 22" stroke="#e76f51" stroke-width="3.2"/></svg>`{=html}
 
 ### Splice-affecting variants and disease
 I investigate how splice-affecting variants contribute to cancer and metabolic diseases, combining biobank genotype data with splicing prediction, survival models and mediation analysis. With the lab I helped build [SpliceAPP](https://bc.imb.sinica.edu.tw/SpliceAPP/), a web server that predicts splicing errors caused by variants near splice sites and branch sites.
 :::
 
 ::: {.card-x}
-[🧪]{.emoji}
+`<svg class="ico" viewBox="0 0 48 48" fill="none" stroke="#14213d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 24h42" stroke-width="2.2"/><rect x="15" y="15" width="19" height="18" rx="4.5" fill="#14213d"/><circle cx="8" cy="24" r="4.6" fill="#e76f51" stroke="#fff" stroke-width="2"/><path d="M38 24h7" stroke="#0f766e" stroke-width="5"/></svg>`{=html}
 
 ### UTR variants, RNA stability and translation
 My doctoral work used massively parallel reporter assays on thousands of disease-relevant UTR variants, together with LASSO regression, to find the sequence features that control RNA stability. UTR dinucleotide composition turned out to be a major determinant ([eLife 2025](https://doi.org/10.7554/eLife.97682)). In a companion study we applied massively parallel polyribosome profiling to the same kind of variants and showed that many disease-relevant UTR mutations also disrupt translation ([eLife reviewed preprint](https://elifesciences.org/reviewed-preprints/98814v3)).
 :::
 
 ::: {.card-x}
-[📈]{.emoji}
+`<svg class="ico" viewBox="0 0 48 48" fill="none" stroke="#14213d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 41h38"/><path d="M5 17h38" stroke-dasharray="2 5" stroke="#0f766e"/><circle cx="9" cy="34" r="2" fill="#14213d" stroke="#14213d"/><circle cx="14" cy="29" r="2" fill="#14213d" stroke="#14213d"/><circle cx="19" cy="35" r="2" fill="#14213d" stroke="#14213d"/><circle cx="24" cy="10" r="2" fill="#e76f51" stroke="#e76f51"/><circle cx="24" cy="23" r="2" fill="#14213d" stroke="#14213d"/><circle cx="29" cy="31" r="2" fill="#14213d" stroke="#14213d"/><circle cx="34" cy="13" r="2" fill="#e76f51" stroke="#e76f51"/><circle cx="34" cy="27" r="2" fill="#14213d" stroke="#14213d"/><circle cx="39" cy="34" r="2" fill="#14213d" stroke="#14213d"/></svg>`{=html}
 
 ### Statistical genetics in biobanks
 With Dr. Yen-Tsung Huang's group I analyze biobank-scale cohorts, including the Taiwan Precision Medicine Initiative (TPMI), Taiwan Biobank (TWB) and UK Biobank, using survival and semicompeting risks mediation analysis, inverse probability weighting, penalized regression GWAS and penetrance estimation of deleterious variants.
 :::
 
 ::: {.card-x}
-[🩺]{.emoji}
+`<svg class="ico" viewBox="0 0 48 48" fill="none" stroke="#14213d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8v32h36"/><path d="M6 14h9v6h9v5h9v4h9"/><path d="M6 14h7v9h8v8h8v5h13" stroke="#e76f51"/></svg>`{=html}
 
 ### Liver disease genetics
 Together with hepatologists, I use Mendelian randomization in TPMI to study hepatic steatosis and hepatocellular carcinoma risk in chronic hepatitis B.

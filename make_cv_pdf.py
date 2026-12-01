@@ -24,6 +24,7 @@ async def main():
         page = await browser.new_page()
         await page.goto(base + "/cv-pdf.html", wait_until="networkidle")
         await page.evaluate("document.fonts.ready.then(() => true)")
+        await page.evaluate("document.querySelectorAll('details').forEach(d => d.open = true)")  # print collapsed sections too
         await page.pdf(path=str(SITE / "Jia-Ying-Su-CV.pdf"), format="A4", print_background=True, prefer_css_page_size=True)
         await browser.close()
 
