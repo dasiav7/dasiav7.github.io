@@ -5,7 +5,7 @@ website:
   title: "Jia-Ying Su"
   description: "Postdoctoral researcher in statistical genetics and RNA biology at Academia Sinica"
   navbar:
-    left:
+    right:
       - text: "About"
         href: index.qmd
       - text: "Research"
@@ -14,14 +14,15 @@ website:
         href: publications.qmd
       - text: "CV"
         href: cv.qmd
+      - icon: github
+        href: https://github.com/dasiav7
+        aria-label: GitHub
   page-footer:
-    center: "© 2026 Jia-Ying Su · Built with Quarto"
+    center: "© 2026 Jia-Ying Su · Academia Sinica, Taipei"
 
 format:
   html:
-    theme:
-      light: flatly
-      dark: darkly
-    css: styles.css
+    theme: [cosmo, theme.scss]
     toc: false
     smooth-scroll: true
+    link-external-newwindow: true

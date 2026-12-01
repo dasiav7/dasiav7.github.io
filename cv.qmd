@@ -4,29 +4,103 @@ title: "Curriculum Vitae"
 
 ## Position
 
-**Postdoctoral Researcher** · 2025 to present
-Institute of Statistical Science and Institute of Molecular Biology, Academia Sinica, Taipei, Taiwan
-Advisors: Dr. Yen-Tsung Huang and Dr. Chien-Ling Lin
+::: {.timeline}
+::: {.tl-item}
+[Present]{.when}
+
+[Postdoctoral Researcher]{.what}
+
+[Institute of Statistical Science and Institute of Molecular Biology, Academia Sinica, Taipei. Advisors: Dr. Yen-Tsung Huang and Dr. Chien-Ling Lin]{.where}
+:::
+:::
 
 ## Education
 
-| | | |
-|---|---|---|
-| **PhD** | Biomedical Informatics, National Yang Ming Chiao Tung University (joint with Academia Sinica) | 2025 |
-| **MS** | Epidemiology and Preventive Medicine, National Taiwan University | 2018 |
-| **BS** | Public Health, China Medical University | 2015 |
+::: {.timeline}
+::: {.tl-item}
+[2025]{.when}
+
+[PhD, Biomedical Informatics]{.what}
+
+[National Yang Ming Chiao Tung University, joint program with Academia Sinica]{.where}
+:::
+
+::: {.tl-item}
+[2018]{.when}
+
+[MS, Epidemiology and Preventive Medicine]{.what}
+
+[National Taiwan University]{.where}
+:::
+
+::: {.tl-item}
+[2015]{.when}
+
+[BS, Public Health]{.what}
+
+[China Medical University]{.where}
+:::
+:::
 
 ## Honors and awards
 
-| | |
-|---|---|
-| 2026 | Poster Competition Award, ISI-ISM-ISSAS Joint Conference, Taipei |
-| 2026 | Postdoctoral Scholar Fellowship, Academia Sinica |
-| 2026 | First Prize, Hsu Chien-Tien Outstanding Paper Award, 31st Symposium on Recent Advances in Cellular and Molecular Biology |
-| 2025 | Merit Award for Outstanding Poster Presentation, Taiwan RNA Symposium |
-| 2025 | RNA Society Research Presentation Fellowship, RNA 2025, San Diego |
-| 2023 | Research Performance Fellowship, Academia Sinica |
-| 2019 | Poster Competition Award, ISI-ISM-ISSAS Joint Conference, Taipei |
+::: {.timeline}
+::: {.tl-item}
+[2026]{.when}
+
+[Poster Competition Award]{.what}
+
+[ISI-ISM-ISSAS Joint Conference, Taipei]{.where}
+:::
+
+::: {.tl-item}
+[2026]{.when}
+
+[Postdoctoral Scholar Fellowship]{.what}
+
+[Academia Sinica]{.where}
+:::
+
+::: {.tl-item}
+[2026]{.when}
+
+[First Prize, Hsu Chien-Tien Outstanding Paper Award]{.what}
+
+[31st Symposium on Recent Advances in Cellular and Molecular Biology]{.where}
+:::
+
+::: {.tl-item}
+[2025]{.when}
+
+[Merit Award for Outstanding Poster Presentation]{.what}
+
+[Taiwan RNA Symposium]{.where}
+:::
+
+::: {.tl-item}
+[2025]{.when}
+
+[RNA Society Research Presentation Fellowship]{.what}
+
+[RNA 2025, San Diego]{.where}
+:::
+
+::: {.tl-item}
+[2023]{.when}
+
+[Research Performance Fellowship]{.what}
+
+[Academia Sinica]{.where}
+:::
+
+::: {.tl-item}
+[2019]{.when}
+
+[Poster Competition Award]{.what}
+
+[ISI-ISM-ISSAS Joint Conference, Taipei]{.where}
+:::
+:::
 
 ## Skills
 

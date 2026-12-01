@@ -1,44 +1,90 @@
 ---
-title: "Jia-Ying Su 蘇家瑩"
-subtitle: "Postdoctoral Researcher, Academia Sinica"
-# To add a photo: upload profile.jpg to this folder, then remove the "#" on the next line
-# image: profile.jpg
-about:
-  template: trestles
-  image-shape: round
-  links:
-    - icon: envelope
-      text: Email
-      href: mailto:jysu@as.edu.tw
-    - icon: github
-      text: GitHub
-      href: https://github.com/dasiav7
-    - icon: journal-text
-      text: eLife paper
-      href: https://doi.org/10.7554/eLife.97682
+pagetitle: "Jia-Ying Su 蘇家瑩"
+page-layout: article
 ---
 
-## About
+::: {.hero}
+<!-- Photo comes straight from the GitHub profile picture -->
+<img class="avatar" src="https://github.com/dasiav7.png?size=400" alt="Jia-Ying Su">
+
+::: {.hero-text}
+[Statistical genetics · RNA biology]{.eyebrow}
+
+<h1>Jia-Ying Su <span class="zh">蘇家瑩</span></h1>
+
+[Postdoctoral researcher at Academia Sinica. I study how genetic variants that act on RNA shape human disease, from high-throughput assays to biobank-scale statistics.]{.lead}
+
+::: {.btn-row}
+[Publications](publications.qmd){.solid}
+[Email](mailto:jysu@as.edu.tw)
+[GitHub](https://github.com/dasiav7)
+[ORCID](https://orcid.org/0000-0001-5934-5458)
+:::
+:::
+:::
+
+## About me
 
 I'm Jia-Ying Su, a postdoctoral researcher at Academia Sinica in Taipei, Taiwan, working jointly in the Institute of Statistical Science and the Institute of Molecular Biology with Dr. Yen-Tsung Huang and Dr. Chien-Ling Lin.
 
-I study how genetic variants that act on RNA shape human disease. My work connects high-throughput functional assays with statistical genetics in large biobanks, mainly the Taiwan Precision Medicine Initiative (TPMI) and UK Biobank.
+My work connects massively parallel functional assays with statistical genetics in large biobanks, mainly the Taiwan Precision Medicine Initiative (TPMI) and UK Biobank, to find out which noncoding variants matter for disease and why.
 
-## Interests
+## What I work on
 
-- Splice-affecting variants and their pleiotropic effects on disease
-- UTR variants and RNA stability
-- Survival and mediation analysis in genetic epidemiology
-- Mendelian randomization
-- Proteomics
+::: {.cards}
+::: {.card-x}
+[🧬]{.emoji}
+
+### Splicing variants
+Splice-affecting variants and their pleiotropic effects on cancer and metabolic diseases.
+:::
+
+::: {.card-x}
+[🧪]{.emoji}
+
+### UTR variants
+How mutations in untranslated regions change RNA stability and translation.
+:::
+
+::: {.card-x}
+[📈]{.emoji}
+
+### Causal inference
+Survival and mediation analysis, and Mendelian randomization in biobank cohorts.
+:::
+
+::: {.card-x}
+[🔬]{.emoji}
+
+### Proteomics
+Quantitative mass spectrometry analysis of cellular differentiation.
+:::
+:::
 
 ## Education
 
-**PhD, Biomedical Informatics** · 2025
-National Yang Ming Chiao Tung University, joint program with Academia Sinica
+::: {.timeline}
+::: {.tl-item}
+[2025]{.when}
 
-**MS, Epidemiology and Preventive Medicine** · 2018
-National Taiwan University
+[PhD, Biomedical Informatics]{.what}
 
-**BS, Public Health** · 2015
-China Medical University
+[National Yang Ming Chiao Tung University, joint program with Academia Sinica]{.where}
+:::
+
+::: {.tl-item}
+[2018]{.when}
+
+[MS, Epidemiology and Preventive Medicine]{.what}
+
+[National Taiwan University]{.where}
+:::
+
+::: {.tl-item}
+[2015]{.when}
+
+[BS, Public Health]{.what}
+
+[China Medical University]{.where}
+:::
+:::

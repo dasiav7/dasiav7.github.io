@@ -2,12 +2,65 @@
 title: "Publications"
 ---
 
-**Su J-Y**, Wang Y-L, Hsieh Y-T, Chang Y-C, Yang C-H, Kang Y, Huang Y-T, Lin C-L. (2025). Multiplexed assays of human disease-relevant mutations reveal UTR dinucleotide composition as a major determinant of RNA stability. *eLife* 13:RP97682. [doi:10.7554/eLife.97682](https://doi.org/10.7554/eLife.97682)
+\* indicates equal contribution. See also my [ORCID record](https://orcid.org/0000-0001-5934-5458).
 
-<!-- Add more papers here: copy the block above and edit it -->
+## Journal articles
+
+::: {.pub}
+[2025]{.year}
+
+::: {.body}
+[Multiplexed assays of human disease-relevant mutations reveal UTR dinucleotide composition as a major determinant of RNA stability]{.ptitle} [First author]{.tag .coral}
+
+[**Su J-Y**, Wang Y-L, Hsieh Y-T, Chang Y-C, Yang C-H, Kang Y, Huang Y-T, Lin C-L]{.authors}
+
+[*eLife* 13:RP97682 · [doi:10.7554/eLife.97682](https://doi.org/10.7554/eLife.97682)]{.venue}
+:::
+:::
+
+::: {.pub}
+[2024]{.year}
+
+::: {.body}
+[SpliceAPP: an interactive web server to predict splicing errors arising from human mutations]{.ptitle} [Co-first author]{.tag .coral}
+
+[Huang A-C\*, **Su J-Y**\*, Hung Y-J\*, Chiang H-L\*, Chen Y-T, Huang Y-T, Yu C-H A, Lin H-N, Lin C-L]{.authors}
+
+[*BMC Genomics* 25:600 · [doi:10.1186/s12864-024-10512-x](https://doi.org/10.1186/s12864-024-10512-x)]{.venue}
+:::
+:::
+
+::: {.pub}
+[2022]{.year}
+
+::: {.body}
+[Mechanism and modeling of human disease-associated near-exon intronic variants that perturb RNA splicing]{.ptitle} [Co-first author]{.tag .coral}
+
+[Chiang H-L\*, Chen Y-T\*, **Su J-Y**\*, Lin H-N, Yu C-H A, Hung Y-J, Wang Y-L, Huang Y-T, Lin C-L]{.authors}
+
+[*Nature Structural & Molecular Biology* 29:1043–1055 · [doi:10.1038/s41594-022-00844-1](https://doi.org/10.1038/s41594-022-00844-1)]{.venue}
+:::
+:::
+
+## Preprints
+
+::: {.pub .preprint}
+[2024]{.year}
+
+::: {.body}
+[Deleterious variants contribute minimal excess risk in large-scale testing]{.ptitle} [Co-first author]{.tag .coral} [Preprint]{.tag .grey}
+
+[Huang Y-T\*, Lai E-Y\*, **Su J-Y**\*, Lu H-J\*, Chen Y-L\*, et al.]{.authors}
+
+[*medRxiv* · [doi:10.1101/2024.10.21.24315653](https://doi.org/10.1101/2024.10.21.24315653)]{.venue}
+:::
+:::
+
+<!-- To add a paper: copy one ::: {.pub} block above and edit the text -->
 
 ## Selected presentations
 
 - *Investigating the Pleiotropic Effects of Splice-Affecting Variants on Cancer and Metabolic Diseases.* Poster, 2026 ISI-ISM-ISSAS Joint Conference, Taipei.
+- Poster presentation, AASLD The Liver Meeting 2026, Denver.
 - Poster presentation, 2025 Taiwan RNA Symposium.
 - Research presentation, RNA 2025, the 30th Annual Meeting of the RNA Society, San Diego.
