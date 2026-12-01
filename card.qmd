@@ -27,7 +27,7 @@ include-in-header:
   <div class="bc" id="bc" role="button" tabindex="0" aria-label="Business card. Tap to flip and show the QR code.">
     <div class="bc-inner">
       <div class="bc-face bc-front">
-        <img class="bc-photo" src="https://github.com/dasiav7.png?size=300" alt="" onerror="this.style.display='none'">
+        <img class="bc-photo" src="photos/portrait.jpg" alt="">
         <div class="bc-id">
           <div class="bc-name">Jia-Ying Su</div>
           <div class="bc-zh">蘇家瑩 博士</div>
