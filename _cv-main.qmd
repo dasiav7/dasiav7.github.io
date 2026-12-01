@@ -32,8 +32,6 @@
 [Lecturer, Biostatistics]{.what}
 
 [EA Core course, Taiwan International Graduate Program in Molecular and Cell Biology (TIGP-MCB), Academia Sinica, Taipei]{.where}
-
-[Three-hour lecture introducing biostatistics to first-year PhD students, with an in-class quiz and reference sheet.]{.note}
 :::
 
 :::

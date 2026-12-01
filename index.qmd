@@ -42,7 +42,7 @@ Splice-affecting variants and their pleiotropic effects on cancer and metabolic 
 :::
 
 ::: {.card-x}
-`<svg class="ico" viewBox="0 0 48 48" fill="none" stroke="#14213d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 24h42" stroke-width="2.2"/><rect x="15" y="15" width="19" height="18" rx="4.5" fill="#14213d"/><circle cx="8" cy="24" r="4.6" fill="#e76f51" stroke="#fff" stroke-width="2"/><path d="M38 24h7" stroke="#0f766e" stroke-width="5"/></svg>`{=html}
+`<svg class="ico" viewBox="0 0 48 48" fill="none" stroke="#14213d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 22a9 9 0 1 1 10 0"/><path d="M19 22v13c0 5-5 7-12 8M29 22v13c0 5 5 7 12 8"/><path d="M19 26h10M19 31h10M19 36h10" stroke-width="2"/><circle cx="24" cy="5.500" r="4.200" fill="#e76f51" stroke="#fff" stroke-width="1.800"/></svg>`{=html}
 
 ### UTR variants
 How mutations in untranslated regions change RNA stability and translation.
