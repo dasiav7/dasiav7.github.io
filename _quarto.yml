@@ -1,5 +1,7 @@
 project:
   type: website
+  resources:
+    - seq.svg
 
 website:
   title: "Jia-Ying Su"
@@ -18,7 +20,7 @@ website:
         href: https://github.com/dasiav7
         aria-label: GitHub
   page-footer:
-    center: "© 2026 Jia-Ying Su · Academia Sinica, Taipei"
+    center: "© 2026 Jia-Ying Su, Academia Sinica, Taipei"
 
 format:
   html:
@@ -26,3 +28,6 @@ format:
     toc: false
     smooth-scroll: true
     link-external-newwindow: true
+    # Same banner header on every page so the whole site shares one look
+    title-block-banner: "#1b1a3a"
+    title-block-banner-color: "#ffffff"

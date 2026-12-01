@@ -2,7 +2,7 @@
 title: "Publications"
 ---
 
-\* indicates equal contribution. See also my [ORCID record](https://orcid.org/0000-0001-5934-5458).
+\* indicates equal contribution. The full, always current list is on [Google Scholar](https://scholar.google.com/citations?user=TPh17sEAAAAJ) and [ORCID](https://orcid.org/0000-0001-5934-5458).
 
 ## Journal articles
 
@@ -10,11 +10,23 @@ title: "Publications"
 [2025]{.year}
 
 ::: {.body}
-[Multiplexed assays of human disease-relevant mutations reveal UTR dinucleotide composition as a major determinant of RNA stability]{.ptitle} [First author]{.tag .coral}
+[Multiplexed assays of human disease-relevant mutations reveal UTR dinucleotide composition as a major determinant of RNA stability]{.ptitle} [Co-first author]{.tag .coral}
 
-[**Su J-Y**, Wang Y-L, Hsieh Y-T, Chang Y-C, Yang C-H, Kang Y, Huang Y-T, Lin C-L]{.authors}
+[**Su J-Y**\*, Wang Y-L\*, Hsieh Y-T, Chang Y-C, Yang C-H, Kang Y, Huang Y-T, Lin C-L]{.authors}
 
 [*eLife* 13:RP97682 · [doi:10.7554/eLife.97682](https://doi.org/10.7554/eLife.97682)]{.venue}
+:::
+:::
+
+::: {.pub}
+[2025]{.year}
+
+::: {.body}
+[Massively parallel splicing assay to examine splicing errors caused by disease-related intronic variants]{.ptitle}
+
+[Chiang H-L\*, Huang A-C\*, Pan S-W, **Su J-Y**, Huang Y-T, Lin C-L]{.authors}
+
+[*Journal of Visualized Experiments* (223) · [doi:10.3791/68984](https://doi.org/10.3791/68984)]{.venue}
 :::
 :::
 
@@ -43,6 +55,18 @@ title: "Publications"
 :::
 
 ## Preprints
+
+::: {.pub .preprint}
+[2024]{.year}
+
+::: {.body}
+[Massively parallel polyribosome profiling reveals translation defects of human disease-relevant UTR mutations]{.ptitle} [Preprint]{.tag .grey}
+
+[**Su J-Y**, Li W-P, Kim M, Chang Y-C, Chiang H-L, Wang Y-L, Huang A-C, Hsieh Y-T, Chiang Y-H, Ko Y-L, Chiang B-J, Yang C-H, Huang Y-T, Lin C-L]{.authors}
+
+[*bioRxiv* · [doi:10.1101/2024.04.11.589132](https://doi.org/10.1101/2024.04.11.589132)]{.venue}
+:::
+:::
 
 ::: {.pub .preprint}
 [2024]{.year}
