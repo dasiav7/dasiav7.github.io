@@ -35,7 +35,7 @@ title: "Curriculum Vitae"
 
 [PhD, Biomedical Informatics]{.what}
 
-[National Yang Ming Chiao Tung University, joint program with Academia Sinica (Taiwan International Graduate Program, Bioinformatics)]{.where}
+[Taiwan International Graduate Program (TIGP) in Bioinformatics, a joint PhD program of Academia Sinica and National Yang Ming Chiao Tung University. Research at Academia Sinica, degree conferred by the Institute of Biomedical Informatics, National Yang Ming Chiao Tung University]{.where}
 
 [Dissertation on how UTR mutations change RNA stability and translation, using massively parallel reporter assays and LASSO modeling. Advisors: Dr. Chien-Ling Lin and Dr. Yen-Tsung Huang.]{.note}
 :::
