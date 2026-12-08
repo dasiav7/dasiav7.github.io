@@ -1,6 +1,18 @@
 ## Journal articles
 
 ::: {.pub}
+[2026]{.year}
+
+::: {.body}
+[Massively parallel polyribosome profiling reveals translation defects of human disease-relevant UTR mutations]{.ptitle} [Co-first author]{.tag .coral}
+
+[**Su J-Y**\*, Li W-P\*, Kim M\*, Chang Y-C, Chiang H-L, Wang Y-L, Huang A-C, Hsieh Y-T, Chiang Y-H, Ko Y-L, Chiang B-J, Yang C-H, Huang Y-T, Lin C-L]{.authors}
+
+[*eLife* 13:RP98814 · [doi:10.7554/eLife.98814](https://doi.org/10.7554/eLife.98814)]{.venue}
+:::
+:::
+
+::: {.pub}
 [2025]{.year}
 
 ::: {.body}
@@ -49,18 +61,6 @@
 :::
 
 ## Preprints
-
-::: {.pub .preprint}
-[2024]{.year}
-
-::: {.body}
-[Massively parallel polyribosome profiling reveals translation defects of human disease-relevant UTR mutations]{.ptitle} [Co-first author]{.tag .coral} [Reviewed preprint]{.tag .grey}
-
-[**Su J-Y**\*, Li W-P\*, Kim M\*, Chang Y-C, Chiang H-L, Wang Y-L, Huang A-C, Hsieh Y-T, Chiang Y-H, Ko Y-L, Chiang B-J, Yang C-H, Huang Y-T, Lin C-L]{.authors}
-
-[*eLife* Reviewed Preprint · [RP98814](https://elifesciences.org/reviewed-preprints/98814v3) · *bioRxiv* [doi:10.1101/2024.04.11.589132](https://doi.org/10.1101/2024.04.11.589132)]{.venue}
-:::
-:::
 
 ::: {.pub .preprint}
 [2024]{.year}
